@@ -937,16 +937,13 @@ summary {
   z-index: 1;
   --size: max(121.6vw, 160svh);
   left: 50%;
-  top: calc(var(--size)*-.304);
-  width: var(--size);
+  top: calc(var(--size)*-.454);
+  width: calc(var(--size)*1.3);
   aspect-ratio: 1;
   -webkit-transform: translateX(-50%);
   transform: translateX(-50%);
-  border-radius: 50%;
-  background: conic-gradient(from 256.4deg,#111415 0deg,#2b3539 207.5deg,transparent 207.5deg);
+  background: url(../img/hero/hero-dome.webp) center/100% no-repeat;
   opacity: .8;
-  -webkit-filter: blur(calc(var(--size) * .04));
-  filter: blur(calc(var(--size) * .04));
   pointer-events: none
 }
 .hero::after {
@@ -976,14 +973,11 @@ summary {
   -webkit-transform: translateX(-50%);
   transform: translateX(-50%);
   --size: min(65svh, 100vw);
-  top: 10%;
-  width: var(--size);
+  top: calc(10% - var(--size)*.3);
+  width: calc(var(--size)*1.6);
   aspect-ratio: 1;
-  border-radius: 50%;
-  background: linear-gradient(0deg,rgba(240,250,255,.62) 0,#daf2ff 136.74%);
+  background: url(../img/hero/hero-light.webp) center/100% no-repeat;
   mix-blend-mode: overlay;
-  -webkit-filter: blur(calc(var(--size) * .1));
-  filter: blur(calc(var(--size) * .1));
   pointer-events: none
 }
 .hero__header {
