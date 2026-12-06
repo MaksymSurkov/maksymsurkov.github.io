@@ -4530,7 +4530,6 @@
             return configWatcher;
         }
         scrollWatcherCreate(configWatcher) {
-            console.log(configWatcher);
             this.observer = new IntersectionObserver((entries, observer) => {
                 entries.forEach(entry => {
                     this.scrollWatcherCallback(entry, observer);
@@ -4889,7 +4888,9 @@
         next.click();
     });
     document.addEventListener("formSent", e => e.detail.form.classList.add("_sent"));
-    window["FLS"] = true;
+    document.addEventListener("click", e => e.target.closest('a[href="#"]') && e.preventDefault());
+    window.addEventListener("load", () => location.hash && history.replaceState(null, "", location.pathname + location.search));
+    window["FLS"] = false;
     addLoadedClass();
     menuInit();
     spollers();
