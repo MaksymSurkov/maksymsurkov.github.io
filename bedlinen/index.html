@@ -7,8 +7,6 @@
 	<title>Bed Linen &amp; Sleep Essentials | Sleepy Shop</title>
 	<meta name="description" content="Sleepy Shop is a portfolio landing page of a fictional bed linen store: pillows, sleep masks, mattresses, duvets and bed sheets.">
 	<meta name="format-detection" content="telephone=no">
-	<!-- Портфоліо-проєкт: індексацію лишаємо (як в інших роботах), у description прямо сказано, що магазин вигаданий -->
-	<!-- <meta name="robots" content="noindex, nofollow"> -->
 
 	<link rel="icon" href="favicon.ico" sizes="any">
 	<link rel="apple-touch-icon" href="files/apple-touch-icon.png">
@@ -24,12 +22,10 @@
 	<meta property="og:image:alt" content="Sleepy Shop: bed with soft pillows under the headline Dream in comfort">
 	<meta name="twitter:card" content="summary_large_image">
 
-	<style>
-		body {
-			opacity: 0;
-		}
-	</style>
-	<link rel="stylesheet" href="css/style.min.css?_v=20261206162229">
+	<!-- Фони hero задані в CSS: вантажимо їх одразу, світле коло — найбільший елемент першого екрана -->
+	<link rel="preload" as="image" href="img/hero/hero-light.webp" fetchpriority="high">
+	<link rel="preload" as="image" href="img/hero/hero-dome.webp">
+	<link rel="stylesheet" href="css/style.min.css?_v=20261206172223">
 </head>
 
 <body>
@@ -91,7 +87,7 @@
 						</a>
 					</div>
 					<div class="hero__image">
-						<img src="img/Hero-pic.webp" alt="Bed with soft white pillows and a cosy duvet">
+						<img src="img/Hero-pic.webp" srcset="img/Hero-pic-800.webp 800w, img/Hero-pic-1400.webp 1400w, img/Hero-pic.webp 2258w" sizes="(max-width: 1350px) calc(100vw - 30px), 1321px" alt="Bed with soft white pillows and a cosy duvet">
 					</div>
 					<div class="hero__feathers" data-feathers="img/feather/" data-feather-class="hero__feather" aria-hidden="true"></div>
 				</div>
@@ -190,11 +186,9 @@
 									</div>
 									<div class="body-tab__content">
 										<div class="body-tab__slider swiper">
-											<!-- Частина слайдера, що рухається -->
 											<div class="body-tab__wrapper swiper-wrapper">
-												<!-- Слайд -->
 												<div class="body-tab__slide swiper-slide card">
-													<img src="img/catalog/1.webp" class="card__image" alt="hotel quality pillow" loading="lazy">
+													<img src="img/catalog/1.webp" srcset="img/catalog/1-600.webp 600w, img/catalog/1.webp 826w" sizes="(max-width: 767.98px) 33vw, 225px" class="card__image" alt="hotel quality pillow" loading="lazy">
 													<div class="card__info">
 														<span class="card__name">hotel quality pillow</span>
 														<div class="card__price">
@@ -205,9 +199,8 @@
 														</div>
 													</div>
 												</div>
-												<!-- Слайд -->
 												<div class="body-tab__slide swiper-slide card">
-													<img src="img/catalog/2.webp" class="card__image" alt="cloud soft pillow" loading="lazy">
+													<img src="img/catalog/2.webp" srcset="img/catalog/2-600.webp 600w, img/catalog/2.webp 778w" sizes="(max-width: 767.98px) 33vw, 225px" class="card__image" alt="cloud soft pillow" loading="lazy">
 													<div class="card__info">
 														<span class="card__name">cloud soft pillow</span>
 														<div class="card__price">
@@ -218,9 +211,8 @@
 														</div>
 													</div>
 												</div>
-												<!-- Слайд -->
 												<div class="body-tab__slide swiper-slide card">
-													<img src="img/catalog/3.webp" class="card__image" alt="bamboo cooling pillow" loading="lazy">
+													<img src="img/catalog/3.webp" srcset="img/catalog/3-600.webp 600w, img/catalog/3.webp 817w" sizes="(max-width: 767.98px) 33vw, 225px" class="card__image" alt="bamboo cooling pillow" loading="lazy">
 													<div class="card__info">
 														<span class="card__name">bamboo cooling pillow</span>
 														<div class="card__price">
@@ -231,9 +223,8 @@
 														</div>
 													</div>
 												</div>
-												<!-- Слайд -->
 												<div class="body-tab__slide swiper-slide card">
-													<img src="img/catalog/4.webp" class="card__image" alt="memory foam pillow" loading="lazy">
+													<img src="img/catalog/4.webp" srcset="img/catalog/4-600.webp 600w, img/catalog/4.webp 734w" sizes="(max-width: 767.98px) 33vw, 225px" class="card__image" alt="memory foam pillow" loading="lazy">
 													<div class="card__info">
 														<span class="card__name">memory foam pillow</span>
 														<div class="card__price">
@@ -262,11 +253,9 @@
 									</div>
 									<div class="body-tab__content">
 										<div class="body-tab__slider swiper">
-											<!-- Частина слайдера, що рухається -->
 											<div class="body-tab__wrapper swiper-wrapper">
-												<!-- Слайд -->
 												<div class="body-tab__slide swiper-slide card">
-													<img src="img/catalog/sheets/sleep-mask-1.webp" class="card__image" alt="turquoise breeze sleep mask" loading="lazy">
+													<img src="img/catalog/sheets/sleep-mask-1.webp" srcset="img/catalog/sheets/sleep-mask-1-600.webp 600w, img/catalog/sheets/sleep-mask-1.webp 1254w" sizes="(max-width: 767.98px) 33vw, 225px" class="card__image" alt="turquoise breeze sleep mask" loading="lazy">
 													<div class="card__info">
 														<span class="card__name">turquoise breeze sleep mask</span>
 														<div class="card__price">
@@ -277,9 +266,8 @@
 														</div>
 													</div>
 												</div>
-												<!-- Слайд -->
 												<div class="body-tab__slide swiper-slide card">
-													<img src="img/catalog/sheets/sleep-mask-2.webp" class="card__image" alt="cloud dream sleep mask" loading="lazy">
+													<img src="img/catalog/sheets/sleep-mask-2.webp" srcset="img/catalog/sheets/sleep-mask-2-600.webp 600w, img/catalog/sheets/sleep-mask-2.webp 1254w" sizes="(max-width: 767.98px) 33vw, 225px" class="card__image" alt="cloud dream sleep mask" loading="lazy">
 													<div class="card__info">
 														<span class="card__name">cloud dream sleep mask</span>
 														<div class="card__price">
@@ -290,9 +278,8 @@
 														</div>
 													</div>
 												</div>
-												<!-- Слайд -->
 												<div class="body-tab__slide swiper-slide card">
-													<img src="img/catalog/sheets/sleep-mask-3.webp" class="card__image" alt="pink pillow sleep mask" loading="lazy">
+													<img src="img/catalog/sheets/sleep-mask-3.webp" srcset="img/catalog/sheets/sleep-mask-3-600.webp 600w, img/catalog/sheets/sleep-mask-3.webp 1254w" sizes="(max-width: 767.98px) 33vw, 225px" class="card__image" alt="pink pillow sleep mask" loading="lazy">
 													<div class="card__info">
 														<span class="card__name">pink pillow sleep mask</span>
 														<div class="card__price">
@@ -303,9 +290,8 @@
 														</div>
 													</div>
 												</div>
-												<!-- Слайд -->
 												<div class="body-tab__slide swiper-slide card">
-													<img src="img/catalog/sheets/sleep-mask-4.webp" class="card__image" alt="lavender silk sleep mask" loading="lazy">
+													<img src="img/catalog/sheets/sleep-mask-4.webp" srcset="img/catalog/sheets/sleep-mask-4-600.webp 600w, img/catalog/sheets/sleep-mask-4.webp 1254w" sizes="(max-width: 767.98px) 33vw, 225px" class="card__image" alt="lavender silk sleep mask" loading="lazy">
 													<div class="card__info">
 														<span class="card__name">lavender silk sleep mask</span>
 														<div class="card__price">
@@ -334,11 +320,9 @@
 									</div>
 									<div class="body-tab__content">
 										<div class="body-tab__slider swiper">
-											<!-- Частина слайдера, що рухається -->
 											<div class="body-tab__wrapper swiper-wrapper">
-												<!-- Слайд -->
 												<div class="body-tab__slide swiper-slide card">
-													<img src="img/catalog/mattress/mattress-1.webp" class="card__image" alt="cloud hybrid mattress" loading="lazy">
+													<img src="img/catalog/mattress/mattress-1.webp" srcset="img/catalog/mattress/mattress-1-600.webp 600w, img/catalog/mattress/mattress-1.webp 1254w" sizes="(max-width: 767.98px) 33vw, 225px" class="card__image" alt="cloud hybrid mattress" loading="lazy">
 													<div class="card__info">
 														<span class="card__name">cloud hybrid mattress</span>
 														<div class="card__price">
@@ -349,9 +333,8 @@
 														</div>
 													</div>
 												</div>
-												<!-- Слайд -->
 												<div class="body-tab__slide swiper-slide card">
-													<img src="img/catalog/mattress/mattress-2.webp" class="card__image" alt="memory foam mattress" loading="lazy">
+													<img src="img/catalog/mattress/mattress-2.webp" srcset="img/catalog/mattress/mattress-2-600.webp 600w, img/catalog/mattress/mattress-2.webp 1254w" sizes="(max-width: 767.98px) 33vw, 225px" class="card__image" alt="memory foam mattress" loading="lazy">
 													<div class="card__info">
 														<span class="card__name">memory foam mattress</span>
 														<div class="card__price">
@@ -362,9 +345,8 @@
 														</div>
 													</div>
 												</div>
-												<!-- Слайд -->
 												<div class="body-tab__slide swiper-slide card">
-													<img src="img/catalog/mattress/mattress-3.webp" class="card__image" alt="orthopedic support mattress" loading="lazy">
+													<img src="img/catalog/mattress/mattress-3.webp" srcset="img/catalog/mattress/mattress-3-600.webp 600w, img/catalog/mattress/mattress-3.webp 1254w" sizes="(max-width: 767.98px) 33vw, 225px" class="card__image" alt="orthopedic support mattress" loading="lazy">
 													<div class="card__info">
 														<span class="card__name">orthopedic support mattress</span>
 														<div class="card__price">
@@ -375,9 +357,8 @@
 														</div>
 													</div>
 												</div>
-												<!-- Слайд -->
 												<div class="body-tab__slide swiper-slide card">
-													<img src="img/catalog/mattress/mattress-4.webp" class="card__image" alt="natural latex mattress" loading="lazy">
+													<img src="img/catalog/mattress/mattress-4.webp" srcset="img/catalog/mattress/mattress-4-600.webp 600w, img/catalog/mattress/mattress-4.webp 1254w" sizes="(max-width: 767.98px) 33vw, 225px" class="card__image" alt="natural latex mattress" loading="lazy">
 													<div class="card__info">
 														<span class="card__name">natural latex mattress</span>
 														<div class="card__price">
@@ -406,11 +387,9 @@
 									</div>
 									<div class="body-tab__content">
 										<div class="body-tab__slider swiper">
-											<!-- Частина слайдера, що рухається -->
 											<div class="body-tab__wrapper swiper-wrapper">
-												<!-- Слайд -->
 												<div class="body-tab__slide swiper-slide card">
-													<img src="img/catalog/blankets/blanket-1.webp" class="card__image" alt="goose down duvet" loading="lazy">
+													<img src="img/catalog/blankets/blanket-1.webp" srcset="img/catalog/blankets/blanket-1-600.webp 600w, img/catalog/blankets/blanket-1.webp 1254w" sizes="(max-width: 767.98px) 33vw, 225px" class="card__image" alt="goose down duvet" loading="lazy">
 													<div class="card__info">
 														<span class="card__name">goose down duvet</span>
 														<div class="card__price">
@@ -421,9 +400,8 @@
 														</div>
 													</div>
 												</div>
-												<!-- Слайд -->
 												<div class="body-tab__slide swiper-slide card">
-													<img src="img/catalog/blankets/blanket-2.webp" class="card__image" alt="all-season duvet" loading="lazy">
+													<img src="img/catalog/blankets/blanket-2.webp" srcset="img/catalog/blankets/blanket-2-600.webp 600w, img/catalog/blankets/blanket-2.webp 1254w" sizes="(max-width: 767.98px) 33vw, 225px" class="card__image" alt="all-season duvet" loading="lazy">
 													<div class="card__info">
 														<span class="card__name">all-season duvet</span>
 														<div class="card__price">
@@ -434,9 +412,8 @@
 														</div>
 													</div>
 												</div>
-												<!-- Слайд -->
 												<div class="body-tab__slide swiper-slide card">
-													<img src="img/catalog/blankets/blanket-3.webp" class="card__image" alt="lightweight summer duvet" loading="lazy">
+													<img src="img/catalog/blankets/blanket-3.webp" srcset="img/catalog/blankets/blanket-3-600.webp 600w, img/catalog/blankets/blanket-3.webp 1254w" sizes="(max-width: 767.98px) 33vw, 225px" class="card__image" alt="lightweight summer duvet" loading="lazy">
 													<div class="card__info">
 														<span class="card__name">lightweight summer duvet</span>
 														<div class="card__price">
@@ -447,9 +424,8 @@
 														</div>
 													</div>
 												</div>
-												<!-- Слайд -->
 												<div class="body-tab__slide swiper-slide card">
-													<img src="img/catalog/blankets/blanket-4.webp" class="card__image" alt="bamboo fiber duvet" loading="lazy">
+													<img src="img/catalog/blankets/blanket-4.webp" srcset="img/catalog/blankets/blanket-4-600.webp 600w, img/catalog/blankets/blanket-4.webp 1254w" sizes="(max-width: 767.98px) 33vw, 225px" class="card__image" alt="bamboo fiber duvet" loading="lazy">
 													<div class="card__info">
 														<span class="card__name">bamboo fiber duvet</span>
 														<div class="card__price">
@@ -478,11 +454,9 @@
 									</div>
 									<div class="body-tab__content">
 										<div class="body-tab__slider swiper">
-											<!-- Частина слайдера, що рухається -->
 											<div class="body-tab__wrapper swiper-wrapper">
-												<!-- Слайд -->
 												<div class="body-tab__slide swiper-slide card">
-													<img src="img/catalog/bedsheet-1.webp" class="card__image" alt="turquoise breeze sheet" loading="lazy">
+													<img src="img/catalog/bedsheet-1.webp" srcset="img/catalog/bedsheet-1-600.webp 600w, img/catalog/bedsheet-1.webp 1254w" sizes="(max-width: 767.98px) 33vw, 225px" class="card__image" alt="turquoise breeze sheet" loading="lazy">
 													<div class="card__info">
 														<span class="card__name">turquoise breeze sheet</span>
 														<div class="card__price">
@@ -493,9 +467,8 @@
 														</div>
 													</div>
 												</div>
-												<!-- Слайд -->
 												<div class="body-tab__slide swiper-slide card">
-													<img src="img/catalog/bedsheet-2.webp" class="card__image" alt="cloud dream sheet" loading="lazy">
+													<img src="img/catalog/bedsheet-2.webp" srcset="img/catalog/bedsheet-2-600.webp 600w, img/catalog/bedsheet-2.webp 1254w" sizes="(max-width: 767.98px) 33vw, 225px" class="card__image" alt="cloud dream sheet" loading="lazy">
 													<div class="card__info">
 														<span class="card__name">cloud dream sheet</span>
 														<div class="card__price">
@@ -506,9 +479,8 @@
 														</div>
 													</div>
 												</div>
-												<!-- Слайд -->
 												<div class="body-tab__slide swiper-slide card">
-													<img src="img/catalog/bedsheet-3.webp" class="card__image" alt="pink pillow sheet" loading="lazy">
+													<img src="img/catalog/bedsheet-3.webp" srcset="img/catalog/bedsheet-3-600.webp 600w, img/catalog/bedsheet-3.webp 1254w" sizes="(max-width: 767.98px) 33vw, 225px" class="card__image" alt="pink pillow sheet" loading="lazy">
 													<div class="card__info">
 														<span class="card__name">pink pillow sheet</span>
 														<div class="card__price">
@@ -519,9 +491,8 @@
 														</div>
 													</div>
 												</div>
-												<!-- Слайд -->
 												<div class="body-tab__slide swiper-slide card">
-													<img src="img/catalog/bedsheet-4.webp" class="card__image" alt="lavender silk sheet" loading="lazy">
+													<img src="img/catalog/bedsheet-4.webp" srcset="img/catalog/bedsheet-4-600.webp 600w, img/catalog/bedsheet-4.webp 1254w" sizes="(max-width: 767.98px) 33vw, 225px" class="card__image" alt="lavender silk sheet" loading="lazy">
 													<div class="card__info">
 														<span class="card__name">lavender silk sheet</span>
 														<div class="card__price">
@@ -555,7 +526,7 @@
 						</a>
 					</div>
 				</div>
-				<img src="img/offer-pic.webp" class="offer__image" alt="" loading="lazy">
+				<img src="img/offer-pic.webp" srcset="img/offer-pic-800.webp 800w, img/offer-pic-1600.webp 1600w, img/offer-pic.webp 2880w" sizes="100vw" class="offer__image" alt="" loading="lazy">
 			</section>
 			<section class="page__blog blog" id="blog">
 				<div class="blog__container">
@@ -588,7 +559,7 @@
 										</a>
 									</div>
 									<div class="blog__image">
-										<img src="img/catalog/mattress/mattress-2.webp" alt="how to choose your mattress" loading="lazy">
+										<img src="img/catalog/mattress/mattress-2.webp" srcset="img/catalog/mattress/mattress-2-600.webp 600w, img/catalog/mattress/mattress-2.webp 1254w" sizes="(max-width: 991.98px) 220px, 450px" alt="how to choose your mattress" loading="lazy">
 									</div>
 								</div>
 								<div class="blog__slide swiper-slide">
@@ -602,7 +573,7 @@
 										</a>
 									</div>
 									<div class="blog__image">
-										<img src="img/catalog/sheets/sleep-mask-1.webp" alt="why silk sleep masks work" loading="lazy">
+										<img src="img/catalog/sheets/sleep-mask-1.webp" srcset="img/catalog/sheets/sleep-mask-1-600.webp 600w, img/catalog/sheets/sleep-mask-1.webp 1254w" sizes="(max-width: 991.98px) 220px, 450px" alt="why silk sleep masks work" loading="lazy">
 									</div>
 								</div>
 								<div class="blog__slide swiper-slide">
@@ -616,7 +587,7 @@
 										</a>
 									</div>
 									<div class="blog__image">
-										<img src="img/catalog/blankets/blanket-1.webp" alt="bedtime rituals for deeper sleep" loading="lazy">
+										<img src="img/catalog/blankets/blanket-1.webp" srcset="img/catalog/blankets/blanket-1-600.webp 600w, img/catalog/blankets/blanket-1.webp 1254w" sizes="(max-width: 991.98px) 220px, 450px" alt="bedtime rituals for deeper sleep" loading="lazy">
 									</div>
 								</div>
 							</div>
@@ -724,7 +695,7 @@
 		</footer>
 
 	</div>
-	<script src="js/app.min.js?_v=20261206162229"></script>
+	<script src="js/app.min.js?_v=20261206172223"></script>
 </body>
 
 </html>

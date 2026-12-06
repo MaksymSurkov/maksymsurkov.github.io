@@ -4790,11 +4790,11 @@
             return featherFiles.get(src);
         })).catch(() => null);
         if (!svgs) return;
-        const B = {
-            W: box.clientWidth,
-            H: box.clientHeight
+        const area = {
+            w: box.clientWidth,
+            h: box.clientHeight
         };
-        B.feathers = svgs.map(svg => {
+        area.feathers = svgs.map(svg => {
             const f = {
                 el: document.createElement("span")
             };
@@ -4803,18 +4803,18 @@
             f.svg = f.el.firstElementChild;
             f.barbs = f.el.querySelectorAll("[data-barbs]");
             box.append(f.el);
-            fall(f, B, rand(0, B.H));
+            fall(f, area, rand(0, area.h));
             f.el.addEventListener("pointerenter", e => blow(f, e));
             return f;
         });
-        new ResizeObserver(() => (B.W = box.clientWidth, B.H = box.clientHeight)).observe(box);
-        new IntersectionObserver(([e]) => B.feathers.forEach(f => e.isIntersecting ? f.anim.play() : f.anim.pause())).observe(box);
+        new ResizeObserver(() => (area.w = box.clientWidth, area.h = box.clientHeight)).observe(box);
+        new IntersectionObserver(([e]) => area.feathers.forEach(f => e.isIntersecting ? f.anim.play() : f.anim.pause())).observe(box);
     }
-    function fall(f, B, y) {
+    function fall(f, area, y) {
         const k = Math.min(Math.max(innerWidth / 1440, .5), 1.3);
         const size = rand(80, 160) * k, amp = rand(15, 40) * k;
         const speed = rand(.8, 1.4), drop = rand(15, 30), spin = rand(-6, 6), seed = rand(0, 99);
-        let x = rand(amp, B.W - size - amp), phase = rand(0, 6.3), rot = rand(-40, 40), t = 0;
+        let x = rand(amp, area.w - size - amp), phase = rand(0, 6.3), rot = rand(-40, 40), t = 0;
         y ??= -size;
         const frames = [];
         for (let i = 0; ;i++, t += .05) {
@@ -4825,11 +4825,11 @@
                     t,
                     transform: `translate(${x + a * s}px, ${y - a * .3 * s * s}px) rotate(${rot + 10 * s}deg) rotateX(${30 * Math.cos(phase)}deg) rotateY(${25 * air}deg)`
                 });
-                if (y > B.H) break;
+                if (y > area.h) break;
             }
             phase += speed * (1 + .3 * air) * .05;
             y += drop * (1 + .3 * air) * .05;
-            x = Math.min(Math.max(x + 5 * air * .05, amp), B.W - size - amp);
+            x = Math.min(Math.max(x + 5 * air * .05, amp), area.w - size - amp);
             rot += spin * .05;
         }
         const T = frames.at(-1).t;
@@ -4844,7 +4844,7 @@
             duration: T * 1e3,
             fill: "forwards"
         });
-        f.anim.onfinish = () => fall(f, B);
+        f.anim.onfinish = () => fall(f, area);
         prev?.cancel();
     }
     function blow(f, e) {
@@ -4881,7 +4881,7 @@
             easing: "cubic-bezier(0.3, 0.7, 0.4, 1)"
         }));
     }
-    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.querySelectorAll("[data-feathers]").forEach(initFeathers);
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) window.addEventListener("load", () => document.querySelectorAll("[data-feathers]").forEach(initFeathers));
     document.querySelector(".tabs__next")?.addEventListener("click", e => {
         const active = e.currentTarget.parentElement.querySelector("._tab-active");
         const next = active.nextElementSibling.matches("[data-tabs-title]") ? active.nextElementSibling : active.parentElement.firstElementChild;
