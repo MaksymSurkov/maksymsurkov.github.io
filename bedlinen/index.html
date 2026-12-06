@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Bed Linen &amp; Sleep Essentials | Sleepy Shop</title>
+	<meta name="description" content="Sleepy Shop is a portfolio landing page of a fictional bed linen store: pillows, sleep masks, mattresses, duvets and bed sheets.">
+	<meta name="format-detection" content="telephone=no">
+	<!-- Портфоліо-проєкт: індексацію лишаємо (як в інших роботах), у description прямо сказано, що магазин вигаданий -->
+	<!-- <meta name="robots" content="noindex, nofollow"> -->
+
+	<link rel="icon" href="favicon.ico" sizes="any">
+	<link rel="apple-touch-icon" href="files/apple-touch-icon.png">
+	<meta name="theme-color" content="#12212E">
+
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Sleepy Shop">
+	<meta property="og:title" content="Bed Linen &amp; Sleep Essentials | Sleepy Shop">
+	<meta property="og:description" content="Portfolio landing page of a fictional bed linen store with falling feathers, glass UI and smooth animations.">
+	<meta property="og:image" content="https://maksymsurkov.github.io/bedlinen/files/og-image.jpg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="og:image:alt" content="Sleepy Shop: bed with soft pillows under the headline Dream in comfort">
+	<meta name="twitter:card" content="summary_large_image">
+
+	<style>
+		body {
+			opacity: 0;
+		}
+	</style>
+	<link rel="stylesheet" href="css/style.min.css?_v=20261206124108">
+</head>
+
+<body>
+	<div class="wrapper">
+		<header class="header">
+			<div class="header__container">
+				<div class="header__menu menu">
+					<button type="button" class="menu__icon icon-menu" aria-label="Menu" aria-expanded="false"><span></span></button>
+					<nav class="menu__body" aria-label="Main">
+						<ul class="menu__list" data-nav-feather>
+							<li class="menu__item"><a href="#home" class="menu__link _active" aria-current="page" data-goto="#home" data-goto-header>home</a></li>
+							<li class="menu__item"><a href="#about" class="menu__link" data-goto="#about" data-goto-header>about</a></li>
+							<li class="menu__item"><a href="#catalog" class="menu__link" data-goto="#catalog" data-goto-header>catalog</a></li>
+							<li class="menu__item"><a href="#offer" class="menu__link" data-goto="#offer" data-goto-header>offer</a></li>
+							<li class="menu__item"><a href="#blog" class="menu__link" data-goto="#blog" data-goto-header>blog</a></li>
+							<li class="menu__feather" aria-hidden="true">
+								<img src="img/logo-pic.svg" alt="">
+							</li>
+						</ul>
+					</nav>
+				</div>
+				<div class="header__actions actions-header">
+					<ul class="actions-header__list">
+						<li class="actions-header__item">
+							<a href="#" class="actions-header__cart" aria-label="Cart">
+								<img src="img/icons/cart.svg" alt="" aria-hidden="true">
+							</a>
+						</li>
+						<li class="actions-header__item">
+							<a href="#" class="actions-header__account" aria-label="Account">
+								<img src="img/icons/account.svg" alt="" aria-hidden="true">
+							</a>
+						</li>
+						<li class="actions-header__item">
+							<div class="actions-header__lang lang" data-lang>
+								<button type="button" class="lang__button" aria-label="Select language" aria-expanded="false" aria-controls="lang-list">
+									<img src="img/icons/lang.svg" alt="" aria-hidden="true">
+								</button>
+								<ul class="lang__list" id="lang-list">
+									<li class="lang__item"><a href="#" class="lang__link _active" lang="en" aria-current="true">EN</a></li>
+									<li class="lang__item"><a href="#" class="lang__link" lang="de">DE</a></li>
+									<li class="lang__item"><a href="#" class="lang__link" lang="fr">FR</a></li>
+								</ul>
+							</div>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</header>
+		<main class="page">
+			<section class="page__hero hero" id="home">
+				<div class="hero__container">
+					<div class="hero__header">
+						<h1 class="hero__title">Dream in comfort</h1>
+						<p class="hero__subtitle">Creating your perfect sleep sanctuary with us</p>
+						<a href="#catalog" class="hero__shop" aria-label="Shop Now" data-goto="#catalog" data-goto-header>
+							<span class="hero__shop-text" data-text="Shop Now"><span>Shop Now</span></span>
+							<span class="hero__shop-line" aria-hidden="true"></span>
+						</a>
+					</div>
+					<div class="hero__image">
+						<img src="img/Hero-pic.webp" alt="Bed with soft white pillows and a cosy duvet">
+					</div>
+					<div class="hero__feathers" data-feathers="img/feather/" data-feather-class="hero__feather" aria-hidden="true"></div>
+				</div>
+			</section>
+			<section class="page__features features" aria-label="Our advantages">
+				<div class="features__container">
+					<ul class="features__list">
+						<li class="features__item">
+							<img src="img/icons/sleep.svg" alt="" class="features__icon" aria-hidden="true">
+							<span class="features__label">Healthy Sleep</span>
+						</li>
+						<li class="features__item">
+							<img src="img/icons/cotton.svg" alt="" class="features__icon" aria-hidden="true">
+							<span class="features__label">100% Cotton</span>
+						</li>
+						<li class="features__item">
+							<img src="img/icons/tailoring.svg" alt="" class="features__icon" aria-hidden="true">
+							<span class="features__label">Best Tailoring</span>
+						</li>
+						<li class="features__item">
+							<img src="img/icons/comfort.svg" alt="" class="features__icon" aria-hidden="true">
+							<span class="features__label">Comfort</span>
+						</li>
+					</ul>
+				</div>
+			</section>
+			<section class="page__about about" id="about">
+				<div class="about__container">
+					<div class="about__content">
+						<h2 class="about__title">About sleepy shop</h2>
+						<div class="about__text">
+							<p>
+								Sleepy is the perfect bedding store for anyone looking to give their bedroom a makeover.
+								With a wide selection of linens including sheets, duvet covers, quilts and pillow cases, they have something to suit every taste.
+							</p>
+							<p>
+								They offer several color options, patterns and textures so that you can create the perfect ambience in your bedroom.
+								Their quality is second to none, with materials well-chosen for comfort and durability.
+							</p>
+						</div>
+						<a href="#about" class="about__more" aria-label="read more">
+							<span class="about__more-text" data-text="Read More"><span>Read More</span></span>
+							<span class="about__more-line" aria-hidden="true"></span>
+						</a>
+					</div>
+					<div class="about__media" data-prlx-parent data-prlx-smooth="40" data-prlx-center="bottom" data-watch data-watch-once data-watch-threshold="0.3">
+						<div class="about__cloud about__cloud_back" data-prlx data-coefficient="14" aria-hidden="true">
+							<img src="img/about/C2.webp" alt="" class="about__cloud-img" data-prlx-mouse data-prlx-cx="300" data-prlx-cy="200" data-prlx-a="12" data-prlx-dxr data-prlx-dyr>
+						</div>
+						<div class="about__image" data-prlx data-coefficient="30">
+							<img src="img/about/About-pic.webp" alt="Pillow floating among the clouds" loading="lazy" data-prlx-mouse data-prlx-cx="600" data-prlx-cy="600" data-prlx-a="12">
+						</div>
+						<div class="about__cloud about__cloud_front" data-prlx data-coefficient="12" aria-hidden="true">
+							<img src="img/about/C1.webp" alt="" class="about__cloud-img" data-prlx-mouse data-prlx-cx="200" data-prlx-cy="100" data-prlx-a="12">
+						</div>
+					</div>
+				</div>
+			</section>
+			<section class="page__catalog catalog" id="catalog">
+				<div class="catalog__container">
+					<h2 class="catalog__title" data-watch data-watch-once>our catalog</h2>
+					<div class="catalog__body">
+						<div data-tabs class="tabs">
+							<div data-tabs-titles class="tabs__navigation">
+								<button type="button" class="tabs__title _tab-active" aria-label="Pillows">
+									<img src="img/icons/pillow.svg" alt="" aria-hidden="true">
+								</button>
+								<button type="button" class="tabs__title" aria-label="Sleep masks">
+									<img src="img/icons/bedsheet.svg" alt="" aria-hidden="true">
+								</button>
+								<button type="button" class="tabs__title" aria-label="Mattresses">
+									<img src="img/icons/mattress.svg" alt="" aria-hidden="true">
+								</button>
+								<button type="button" class="tabs__title" aria-label="Duvets">
+									<img src="img/icons/duvet.svg" alt="" aria-hidden="true">
+								</button>
+								<button type="button" class="tabs__title" aria-label="Bed sheets">
+									<img src="img/icons/sheet.svg" alt="" aria-hidden="true">
+								</button>
+								<button type="button" class="tabs__next" aria-label="Next category">
+									<img src="img/icons/arrow.svg" alt="" aria-hidden="true">
+								</button>
+							</div>
+							<div data-tabs-body class="tabs__content">
+								<div class="tabs__body body-tab">
+									<div class="body-tab__header" data-showmore data-showmore-media="479.98,max">
+										<h3 class="body-tab__title">our pillows</h3>
+										<p class="body-tab__text" data-showmore-content="135">
+											Our pillows have made a name for themselves with regard to comfort and quality.
+											Crafted from plush fibers like bamboo and premium goose down, they make sure you drift off to sleep in no time.
+											Specially designed with advanced technology, our pillows contours perfectly to your body,
+											giving you just the right amount of support for perfect alignment throughout the night.
+											Held on pedestals for its breathability, coolness and durability, these state-of-the-art pillows are the perfect way to end each day.
+										</p>
+										<button type="button" class="body-tab__expand" data-showmore-button hidden aria-label="Show more"><img src="img/icons/arrow.svg" alt="" aria-hidden="true"></button>
+									</div>
+									<div class="body-tab__content">
+										<div class="body-tab__slider swiper">
+											<!-- Частина слайдера, що рухається -->
+											<div class="body-tab__wrapper swiper-wrapper">
+												<!-- Слайд -->
+												<div class="body-tab__slide swiper-slide card">
+													<img src="img/catalog/1.webp" class="card__image" alt="hotel quality pillow" loading="lazy">
+													<div class="card__info">
+														<span class="card__name">hotel quality pillow</span>
+														<div class="card__price">
+															<span>125$</span>
+															<a href="#" class="card__cart" aria-label="Add hotel quality pillow to cart">
+																<img src="img/icons/cart.svg" alt="" aria-hidden="true">
+															</a>
+														</div>
+													</div>
+												</div>
+												<!-- Слайд -->
+												<div class="body-tab__slide swiper-slide card">
+													<img src="img/catalog/2.webp" class="card__image" alt="cloud soft pillow" loading="lazy">
+													<div class="card__info">
+														<span class="card__name">cloud soft pillow</span>
+														<div class="card__price">
+															<span>139$</span>
+															<a href="#" class="card__cart" aria-label="Add cloud soft pillow to cart">
+																<img src="img/icons/cart.svg" alt="" aria-hidden="true">
+															</a>
+														</div>
+													</div>
+												</div>
+												<!-- Слайд -->
+												<div class="body-tab__slide swiper-slide card">
+													<img src="img/catalog/3.webp" class="card__image" alt="bamboo cooling pillow" loading="lazy">
+													<div class="card__info">
+														<span class="card__name">bamboo cooling pillow</span>
+														<div class="card__price">
+															<span>98$</span>
+															<a href="#" class="card__cart" aria-label="Add bamboo cooling pillow to cart">
+																<img src="img/icons/cart.svg" alt="" aria-hidden="true">
+															</a>
+														</div>
+													</div>
+												</div>
+												<!-- Слайд -->
+												<div class="body-tab__slide swiper-slide card">
+													<img src="img/catalog/4.webp" class="card__image" alt="memory foam pillow" loading="lazy">
+													<div class="card__info">
+														<span class="card__name">memory foam pillow</span>
+														<div class="card__price">
+															<span>149$</span>
+															<a href="#" class="card__cart" aria-label="Add memory foam pillow to cart">
+																<img src="img/icons/cart.svg" alt="" aria-hidden="true">
+															</a>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div class="tabs__body body-tab">
+									<div class="body-tab__header" data-showmore data-showmore-media="479.98,max">
+										<h3 class="body-tab__title">our sleep masks</h3>
+										<p class="body-tab__text" data-showmore-content="135">
+											Our sleep masks block out the light so you can fall asleep anywhere, any time of day.
+											Made from smooth mulberry silk with a soft padded lining, they rest gently on your eyes without any pressure.
+											The wide elastic band stays in place all night and never pulls your hair,
+											and the breathable fabric keeps your skin cool and calm.
+											Each mask matches the print of our bed sheets, so your whole bedroom feels like one dreamy set.
+										</p>
+										<button type="button" class="body-tab__expand" data-showmore-button hidden aria-label="Show more"><img src="img/icons/arrow.svg" alt="" aria-hidden="true"></button>
+									</div>
+									<div class="body-tab__content">
+										<div class="body-tab__slider swiper">
+											<!-- Частина слайдера, що рухається -->
+											<div class="body-tab__wrapper swiper-wrapper">
+												<!-- Слайд -->
+												<div class="body-tab__slide swiper-slide card">
+													<img src="img/catalog/sheets/sleep-mask-1.webp" class="card__image" alt="turquoise breeze sleep mask" loading="lazy">
+													<div class="card__info">
+														<span class="card__name">turquoise breeze sleep mask</span>
+														<div class="card__price">
+															<span>19$</span>
+															<a href="#" class="card__cart" aria-label="Add turquoise breeze sleep mask to cart">
+																<img src="img/icons/cart.svg" alt="" aria-hidden="true">
+															</a>
+														</div>
+													</div>
+												</div>
+												<!-- Слайд -->
+												<div class="body-tab__slide swiper-slide card">
+													<img src="img/catalog/sheets/sleep-mask-2.webp" class="card__image" alt="cloud dream sleep mask" loading="lazy">
+													<div class="card__info">
+														<span class="card__name">cloud dream sleep mask</span>
+														<div class="card__price">
+															<span>22$</span>
+															<a href="#" class="card__cart" aria-label="Add cloud dream sleep mask to cart">
+																<img src="img/icons/cart.svg" alt="" aria-hidden="true">
+															</a>
+														</div>
+													</div>
+												</div>
+												<!-- Слайд -->
+												<div class="body-tab__slide swiper-slide card">
+													<img src="img/catalog/sheets/sleep-mask-3.webp" class="card__image" alt="pink pillow sleep mask" loading="lazy">
+													<div class="card__info">
+														<span class="card__name">pink pillow sleep mask</span>
+														<div class="card__price">
+															<span>21$</span>
+															<a href="#" class="card__cart" aria-label="Add pink pillow sleep mask to cart">
+																<img src="img/icons/cart.svg" alt="" aria-hidden="true">
+															</a>
+														</div>
+													</div>
+												</div>
+												<!-- Слайд -->
+												<div class="body-tab__slide swiper-slide card">
+													<img src="img/catalog/sheets/sleep-mask-4.webp" class="card__image" alt="lavender silk sleep mask" loading="lazy">
+													<div class="card__info">
+														<span class="card__name">lavender silk sleep mask</span>
+														<div class="card__price">
+															<span>25$</span>
+															<a href="#" class="card__cart" aria-label="Add lavender silk sleep mask to cart">
+																<img src="img/icons/cart.svg" alt="" aria-hidden="true">
+															</a>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div class="tabs__body body-tab">
+									<div class="body-tab__header" data-showmore data-showmore-media="479.98,max">
+										<h3 class="body-tab__title">our mattresses</h3>
+										<p class="body-tab__text" data-showmore-content="135">
+											Our mattresses are built for deep, uninterrupted sleep.
+											Layers of responsive memory foam, pocket springs and natural latex adapt to every curve of your body.
+											Zoned support keeps your spine in perfect alignment,
+											while breathable covers and cooling gel draw heat away so you never wake up too warm.
+											Each mattress is tested for durability and comes ready to give you years of restful nights.
+										</p>
+										<button type="button" class="body-tab__expand" data-showmore-button hidden aria-label="Show more"><img src="img/icons/arrow.svg" alt="" aria-hidden="true"></button>
+									</div>
+									<div class="body-tab__content">
+										<div class="body-tab__slider swiper">
+											<!-- Частина слайдера, що рухається -->
+											<div class="body-tab__wrapper swiper-wrapper">
+												<!-- Слайд -->
+												<div class="body-tab__slide swiper-slide card">
+													<img src="img/catalog/mattress/mattress-1.webp" class="card__image" alt="cloud hybrid mattress" loading="lazy">
+													<div class="card__info">
+														<span class="card__name">cloud hybrid mattress</span>
+														<div class="card__price">
+															<span>899$</span>
+															<a href="#" class="card__cart" aria-label="Add cloud hybrid mattress to cart">
+																<img src="img/icons/cart.svg" alt="" aria-hidden="true">
+															</a>
+														</div>
+													</div>
+												</div>
+												<!-- Слайд -->
+												<div class="body-tab__slide swiper-slide card">
+													<img src="img/catalog/mattress/mattress-2.webp" class="card__image" alt="memory foam mattress" loading="lazy">
+													<div class="card__info">
+														<span class="card__name">memory foam mattress</span>
+														<div class="card__price">
+															<span>749$</span>
+															<a href="#" class="card__cart" aria-label="Add memory foam mattress to cart">
+																<img src="img/icons/cart.svg" alt="" aria-hidden="true">
+															</a>
+														</div>
+													</div>
+												</div>
+												<!-- Слайд -->
+												<div class="body-tab__slide swiper-slide card">
+													<img src="img/catalog/mattress/mattress-3.webp" class="card__image" alt="orthopedic support mattress" loading="lazy">
+													<div class="card__info">
+														<span class="card__name">orthopedic support mattress</span>
+														<div class="card__price">
+															<span>829$</span>
+															<a href="#" class="card__cart" aria-label="Add orthopedic support mattress to cart">
+																<img src="img/icons/cart.svg" alt="" aria-hidden="true">
+															</a>
+														</div>
+													</div>
+												</div>
+												<!-- Слайд -->
+												<div class="body-tab__slide swiper-slide card">
+													<img src="img/catalog/mattress/mattress-4.webp" class="card__image" alt="natural latex mattress" loading="lazy">
+													<div class="card__info">
+														<span class="card__name">natural latex mattress</span>
+														<div class="card__price">
+															<span>999$</span>
+															<a href="#" class="card__cart" aria-label="Add natural latex mattress to cart">
+																<img src="img/icons/cart.svg" alt="" aria-hidden="true">
+															</a>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div class="tabs__body body-tab">
+									<div class="body-tab__header" data-showmore data-showmore-media="479.98,max">
+										<h3 class="body-tab__title">our duvets</h3>
+										<p class="body-tab__text" data-showmore-content="135">
+											Our duvets wrap you in light, cloud-like warmth.
+											Filled with ethically sourced goose down, hypoallergenic microfiber or soft bamboo fiber, they trap heat without feeling heavy.
+											Box-stitched construction keeps the filling evenly spread,
+											so there are no cold spots on chilly nights.
+											Pick a lightweight summer duvet, an all-season option or an extra-warm winter one to match the way you sleep.
+										</p>
+										<button type="button" class="body-tab__expand" data-showmore-button hidden aria-label="Show more"><img src="img/icons/arrow.svg" alt="" aria-hidden="true"></button>
+									</div>
+									<div class="body-tab__content">
+										<div class="body-tab__slider swiper">
+											<!-- Частина слайдера, що рухається -->
+											<div class="body-tab__wrapper swiper-wrapper">
+												<!-- Слайд -->
+												<div class="body-tab__slide swiper-slide card">
+													<img src="img/catalog/blankets/blanket-1.webp" class="card__image" alt="goose down duvet" loading="lazy">
+													<div class="card__info">
+														<span class="card__name">goose down duvet</span>
+														<div class="card__price">
+															<span>299$</span>
+															<a href="#" class="card__cart" aria-label="Add goose down duvet to cart">
+																<img src="img/icons/cart.svg" alt="" aria-hidden="true">
+															</a>
+														</div>
+													</div>
+												</div>
+												<!-- Слайд -->
+												<div class="body-tab__slide swiper-slide card">
+													<img src="img/catalog/blankets/blanket-2.webp" class="card__image" alt="all-season duvet" loading="lazy">
+													<div class="card__info">
+														<span class="card__name">all-season duvet</span>
+														<div class="card__price">
+															<span>219$</span>
+															<a href="#" class="card__cart" aria-label="Add all-season duvet to cart">
+																<img src="img/icons/cart.svg" alt="" aria-hidden="true">
+															</a>
+														</div>
+													</div>
+												</div>
+												<!-- Слайд -->
+												<div class="body-tab__slide swiper-slide card">
+													<img src="img/catalog/blankets/blanket-3.webp" class="card__image" alt="lightweight summer duvet" loading="lazy">
+													<div class="card__info">
+														<span class="card__name">lightweight summer duvet</span>
+														<div class="card__price">
+															<span>159$</span>
+															<a href="#" class="card__cart" aria-label="Add lightweight summer duvet to cart">
+																<img src="img/icons/cart.svg" alt="" aria-hidden="true">
+															</a>
+														</div>
+													</div>
+												</div>
+												<!-- Слайд -->
+												<div class="body-tab__slide swiper-slide card">
+													<img src="img/catalog/blankets/blanket-4.webp" class="card__image" alt="bamboo fiber duvet" loading="lazy">
+													<div class="card__info">
+														<span class="card__name">bamboo fiber duvet</span>
+														<div class="card__price">
+															<span>249$</span>
+															<a href="#" class="card__cart" aria-label="Add bamboo fiber duvet to cart">
+																<img src="img/icons/cart.svg" alt="" aria-hidden="true">
+															</a>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div class="tabs__body body-tab">
+									<div class="body-tab__header" data-showmore data-showmore-media="479.98,max">
+										<h3 class="body-tab__title">our bed sheets</h3>
+										<p class="body-tab__text" data-showmore-content="135">
+											Our printed bed sheets turn your bed into a small work of art.
+											Each design is printed on soft cotton sateen that feels smooth against your skin and stays bright wash after wash.
+											From airy clouds to drifting feathers and silky waves, every pattern is made to bring calm to your bedroom,
+											while the breathable fabric keeps you cool and comfortable all night long.
+											Mix and match them with our pillows and duvets to create a look that is truly yours.
+										</p>
+										<button type="button" class="body-tab__expand" data-showmore-button hidden aria-label="Show more"><img src="img/icons/arrow.svg" alt="" aria-hidden="true"></button>
+									</div>
+									<div class="body-tab__content">
+										<div class="body-tab__slider swiper">
+											<!-- Частина слайдера, що рухається -->
+											<div class="body-tab__wrapper swiper-wrapper">
+												<!-- Слайд -->
+												<div class="body-tab__slide swiper-slide card">
+													<img src="img/catalog/bedsheet-1.webp" class="card__image" alt="turquoise breeze sheet" loading="lazy">
+													<div class="card__info">
+														<span class="card__name">turquoise breeze sheet</span>
+														<div class="card__price">
+															<span>89$</span>
+															<a href="#" class="card__cart" aria-label="Add turquoise breeze sheet to cart">
+																<img src="img/icons/cart.svg" alt="" aria-hidden="true">
+															</a>
+														</div>
+													</div>
+												</div>
+												<!-- Слайд -->
+												<div class="body-tab__slide swiper-slide card">
+													<img src="img/catalog/bedsheet-2.webp" class="card__image" alt="cloud dream sheet" loading="lazy">
+													<div class="card__info">
+														<span class="card__name">cloud dream sheet</span>
+														<div class="card__price">
+															<span>95$</span>
+															<a href="#" class="card__cart" aria-label="Add cloud dream sheet to cart">
+																<img src="img/icons/cart.svg" alt="" aria-hidden="true">
+															</a>
+														</div>
+													</div>
+												</div>
+												<!-- Слайд -->
+												<div class="body-tab__slide swiper-slide card">
+													<img src="img/catalog/bedsheet-3.webp" class="card__image" alt="pink pillow sheet" loading="lazy">
+													<div class="card__info">
+														<span class="card__name">pink pillow sheet</span>
+														<div class="card__price">
+															<span>92$</span>
+															<a href="#" class="card__cart" aria-label="Add pink pillow sheet to cart">
+																<img src="img/icons/cart.svg" alt="" aria-hidden="true">
+															</a>
+														</div>
+													</div>
+												</div>
+												<!-- Слайд -->
+												<div class="body-tab__slide swiper-slide card">
+													<img src="img/catalog/bedsheet-4.webp" class="card__image" alt="lavender silk sheet" loading="lazy">
+													<div class="card__info">
+														<span class="card__name">lavender silk sheet</span>
+														<div class="card__price">
+															<span>109$</span>
+															<a href="#" class="card__cart" aria-label="Add lavender silk sheet to cart">
+																<img src="img/icons/cart.svg" alt="" aria-hidden="true">
+															</a>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section class="page__offer offer" id="offer">
+				<div class="offer__container">
+					<div class="offer__body">
+						<h2 class="offer__title">save up to 70% Off</h2>
+						<p class="offer__text">
+							Our pillows are the perfect way to improve your sleep quality, and now there’s even more incentive to upgrade with our 70% off offer!
+							Get cozy with a premium pillow that is soft, supportive, and durable enough to last for years
+						</p>
+						<a href="#catalog" class="offer__shop" aria-label="Buy Now" data-goto="#catalog" data-goto-header>
+							<span class="offer__shop-text" data-text="Buy Now"><span>Buy Now</span></span>
+							<span class="offer__shop-line" aria-hidden="true"></span>
+						</a>
+					</div>
+				</div>
+				<img src="img/offer-pic.webp" class="offer__image" alt="" loading="lazy">
+			</section>
+			<section class="page__blog blog" id="blog">
+				<div class="blog__container">
+					<h2 class="blog__title" data-watch data-watch-once>our blog</h2>
+					<div class="blog__content">
+						<div class="blog__slider swiper">
+							<div class="blog__wrapper swiper-wrapper">
+								<div class="blog__slide swiper-slide">
+									<div class="blog__body" data-showmore data-showmore-media="479.98,max">
+										<h3 class="blog__heading">benefits of good pillow</h3>
+										<p class="blog__text" data-showmore-content="120">There has long been speculation about the impact that sleeping on a quality pillow and seeing your dreams have on each other. Some people believe that when you sleep on good pillows, it allows dream energy to flow freely, allowing for clearer and more vivid dreams. Others maintain that a good night's sleep is simply not possible without a comfortable and supportive pillow.</p>
+										<button type="button" class="blog__expand" data-showmore-button hidden aria-label="Show more"><img src="img/icons/arrow.svg" alt="" aria-hidden="true"></button>
+										<a href="#" class="blog__more" aria-label="Read more: benefits of good pillow">
+											<span class="blog__more-text" data-text="Read More"><span>Read More</span></span>
+											<span class="blog__more-line" aria-hidden="true"></span>
+										</a>
+									</div>
+									<div class="blog__image">
+										<img src="img/pillow_yellow 1.webp" alt="benefits of good pillow" loading="lazy">
+									</div>
+								</div>
+								<div class="blog__slide swiper-slide">
+									<div class="blog__body" data-showmore data-showmore-media="479.98,max">
+										<h3 class="blog__heading">how to choose your mattress</h3>
+										<p class="blog__text" data-showmore-content="120">The right mattress is the foundation of healthy sleep. Side sleepers usually need a softer surface that cushions the shoulders and hips, while back and stomach sleepers rest better on a firmer base that keeps the spine straight. Pay attention to the materials too: memory foam hugs every curve, springs keep the air moving, and natural latex gives a little of both.</p>
+										<button type="button" class="blog__expand" data-showmore-button hidden aria-label="Show more"><img src="img/icons/arrow.svg" alt="" aria-hidden="true"></button>
+										<a href="#" class="blog__more" aria-label="Read more: how to choose your mattress">
+											<span class="blog__more-text" data-text="Read More"><span>Read More</span></span>
+											<span class="blog__more-line" aria-hidden="true"></span>
+										</a>
+									</div>
+									<div class="blog__image">
+										<img src="img/catalog/mattress/mattress-2.webp" alt="how to choose your mattress" loading="lazy">
+									</div>
+								</div>
+								<div class="blog__slide swiper-slide">
+									<div class="blog__body" data-showmore data-showmore-media="479.98,max">
+										<h3 class="blog__heading">why silk sleep masks work</h3>
+										<p class="blog__text" data-showmore-content="120">Even a little light can tell your brain it is time to wake up. A silk sleep mask blocks it out completely, helping your body produce melatonin and fall asleep faster. Silk is also gentle on the delicate skin around the eyes: it does not pull, does not absorb your night cream and stays cool all night long, so you wake up without creases.</p>
+										<button type="button" class="blog__expand" data-showmore-button hidden aria-label="Show more"><img src="img/icons/arrow.svg" alt="" aria-hidden="true"></button>
+										<a href="#" class="blog__more" aria-label="Read more: why silk sleep masks work">
+											<span class="blog__more-text" data-text="Read More"><span>Read More</span></span>
+											<span class="blog__more-line" aria-hidden="true"></span>
+										</a>
+									</div>
+									<div class="blog__image">
+										<img src="img/catalog/sheets/sleep-mask-1.webp" alt="why silk sleep masks work" loading="lazy">
+									</div>
+								</div>
+								<div class="blog__slide swiper-slide">
+									<div class="blog__body" data-showmore data-showmore-media="479.98,max">
+										<h3 class="blog__heading">bedtime rituals for deeper sleep</h3>
+										<p class="blog__text" data-showmore-content="120">A calm evening routine tells your body that the day is over. Dim the lights an hour before bed, put your phone away and keep the bedroom cool and quiet. A warm shower, a cup of herbal tea or a few pages of a paper book work wonders, and a soft, light blanket turns your bed into the place you want to come back to every night.</p>
+										<button type="button" class="blog__expand" data-showmore-button hidden aria-label="Show more"><img src="img/icons/arrow.svg" alt="" aria-hidden="true"></button>
+										<a href="#" class="blog__more" aria-label="Read more: bedtime rituals for deeper sleep">
+											<span class="blog__more-text" data-text="Read More"><span>Read More</span></span>
+											<span class="blog__more-line" aria-hidden="true"></span>
+										</a>
+									</div>
+									<div class="blog__image">
+										<img src="img/catalog/blankets/blanket-1.webp" alt="bedtime rituals for deeper sleep" loading="lazy">
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="blog__controls">
+							<button type="button" class="blog__arrow blog__arrow_prev" aria-label="Previous post">
+								<img src="img/icons/arrow.svg" alt="" aria-hidden="true">
+							</button>
+							<div class="blog__pagination"></div>
+							<button type="button" class="blog__arrow blog__arrow_next" aria-label="Next post">
+								<img src="img/icons/arrow.svg" alt="" aria-hidden="true">
+							</button>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section class="page__subscribe subscribe" id="subscribe">
+				<div class="subscribe__container">
+					<h2 class="subscribe__title">subscribe to get the latest news about us</h2>
+					<p class="subscribe__text">
+						<span>Sign up for our newsletter & knowing about</span>
+						<span>offers we never spam your inbox, so don't worry.</span>
+					</p>
+					<form action="#" class="subscribe__form" data-dev novalidate>
+						<div class="subscribe__field">
+							<img src="img/icons/mail.svg" class="subscribe__icon" alt="" aria-hidden="true">
+							<input type="email" name="email" class="subscribe__input" placeholder="Enter your email" autocomplete="email" aria-label="Email" data-required="email" data-error="Please enter a valid email">
+						</div>
+						<button type="submit" class="subscribe__button" aria-label="Subscribe Now">
+							<span class="subscribe__button-text" data-text="Subscribe Now"><span>Subscribe Now</span></span>
+							<span class="subscribe__button-line" aria-hidden="true"></span>
+						</button>
+						<p class="subscribe__thanks" role="status">Thank you for subscribing! Sweet dreams are on the way.</p>
+					</form>
+				</div>
+			</section>
+		</main>
+		<footer class="footer">
+			<div class="footer__feathers" data-feathers="img/feather/" data-feather-class="footer__feather" aria-hidden="true"></div>
+			<div class="footer__scene" aria-hidden="true">
+				<img loading="lazy" src="img/footer/199.webp" width="778" height="778" class="footer__girl" alt="">
+				<img loading="lazy" src="img/footer/fl3.webp" width="825" height="299" class="footer__cloud footer__cloud_l3" alt="">
+				<img loading="lazy" src="img/footer/fl1.webp" width="924" height="254" class="footer__cloud footer__cloud_l1" alt="">
+				<img loading="lazy" src="img/footer/fl2.webp" width="393" height="286" class="footer__cloud footer__cloud_l2" alt="">
+				<img loading="lazy" src="img/footer/fr2.webp" width="674" height="280" class="footer__cloud footer__cloud_r2" alt="">
+				<img loading="lazy" src="img/footer/fr1.webp" width="966" height="176" class="footer__cloud footer__cloud_r1" alt="">
+			</div>
+			<div class="footer__container">
+				<!-- На мобільному колонки стають спойлерами (модуль spollers), відкритий лише один -->
+				<nav class="footer__menu" aria-label="Footer" data-spollers="767.98,max" data-one-spoller>
+					<details class="footer__column">
+						<summary class="footer__title">about</summary>
+						<ul class="footer__list">
+							<li><a href="#" class="footer__link">our story</a></li>
+							<li><a href="#" class="footer__link">our impact</a></li>
+							<li><a href="#" class="footer__link">FAQ</a></li>
+						</ul>
+					</details>
+					<details class="footer__column">
+						<summary class="footer__title">customer resources</summary>
+						<ul class="footer__list">
+							<li><a href="#" class="footer__link">e-catalog</a></li>
+							<li><a href="#" class="footer__link">request catalog</a></li>
+							<li><a href="#" class="footer__link">support</a></li>
+						</ul>
+					</details>
+					<details class="footer__column">
+						<summary class="footer__title">services</summary>
+						<ul class="footer__list">
+							<li><a href="#" class="footer__link">delivery &amp; shipping</a></li>
+							<li><a href="#" class="footer__link">returns</a></li>
+							<li><a href="#" class="footer__link">guarantee</a></li>
+						</ul>
+					</details>
+				</nav>
+				<div class="footer__contacts">
+					<ul class="footer__list">
+						<li>
+							<a href="#" class="footer__contact">
+								<img src="img/icons/location.svg" alt="" aria-hidden="true">
+								<span>12 John Avenue #2, New York</span>
+							</a>
+						</li>
+						<li>
+							<a href="mailto:hello@sleepyshop.example" class="footer__contact">
+								<img src="img/icons/mail.svg" alt="" aria-hidden="true">
+								<span>hello@sleepyshop.example</span>
+							</a>
+						</li>
+						<li>
+							<a href="tel:+12223475337" class="footer__contact">
+								<img src="img/icons/phone.svg" alt="" aria-hidden="true">
+								<span>+1-222-34-SLEEP</span>
+							</a>
+						</li>
+					</ul>
+					<div class="footer__social">
+						<span>Social Media:</span>
+						<a href="#" class="footer__social-link" aria-label="LinkedIn"><img src="img/icons/linkedin.svg" alt="" aria-hidden="true"></a>
+						<a href="#" class="footer__social-link" aria-label="Pinterest"><img src="img/icons/pinterest.svg" alt="" aria-hidden="true"></a>
+						<a href="#" class="footer__social-link" aria-label="Instagram"><img src="img/icons/instagram.svg" alt="" aria-hidden="true"></a>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+	</div>
+	<script src="js/app.min.js?_v=20261206124108"></script>
+</body>
+
+</html>

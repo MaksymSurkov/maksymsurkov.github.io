@@ -1,0 +1,12 @@
+<svg width="24" height="30" viewBox="0 0 24 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M12 0C5.37 0 0 5.24 0 11.7C0 20.48 12 30 12 30C12 30 24 20.48 24 11.7C24 5.24 18.63 0 12 0ZM12 16.2C14.49 16.2 16.5 14.19 16.5 11.7C16.5 9.21 14.49 7.2 12 7.2C9.51 7.2 7.5 9.21 7.5 11.7C7.5 14.19 9.51 16.2 12 16.2Z" fill="url(#g)"/>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="0.15" gradientUnits="objectBoundingBox">
+<stop offset="0.27" stop-color="#A3A3A3"/>
+<stop offset="0.41" stop-color="#CCCCCC"/>
+<stop offset="0.55" stop-color="white"/>
+<stop offset="0.68" stop-color="#CCCCCC"/>
+<stop offset="0.83" stop-color="#A3A3A3"/>
+</linearGradient>
+</defs>
+</svg>
