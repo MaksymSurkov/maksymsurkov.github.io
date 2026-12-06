@@ -68,7 +68,7 @@ label {
 button,
 option,
 select {
-  cursor: pointer
+  cursor: url(../img/icons/cursor-hover.svg) 12 12,pointer
 }
 a {
   display: inline-block;
@@ -315,7 +315,7 @@ body {
   padding: 1.875rem .625rem 1.5625rem;
   scale: .7;
   border-radius: 1.5625rem;
-  cursor: pointer;
+  cursor: url(../img/icons/cursor-hover.svg) 12 12,pointer;
   transition: scale .8s ease,background-color .5s ease
 }
 .card::before {
@@ -361,7 +361,7 @@ body {
 }
 .card.swiper-slide-active {
   scale: 1;
-  cursor: default
+  cursor: url(../img/icons/cursor.svg) 12 12,auto
 }
 .card.swiper-slide-active::after,
 .card.swiper-slide-active::before {
@@ -451,45 +451,16 @@ body {
 ._showmore-active [data-showmore-button] span:last-child {
   display: block
 }
-html:has(.fls-cursor) * {
-  cursor: none!important
+html {
+  cursor: url(../img/icons/cursor.svg) 12 12,auto
 }
-.fls-cursor {
-  width: 100%;
-  height: 100%;
-  position: fixed;
-  left: 0;
-  top: 0;
-  z-index: 1000;
-  pointer-events: none
+a,
+label,
+summary {
+  cursor: url(../img/icons/cursor-hover.svg) 12 12,pointer
 }
-.fls-cursor__pointer {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 1.5rem;
-  height: 1.5rem;
-  will-change: transform
-}
-.fls-cursor__pointer::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border: .0625rem solid #fff;
-  border-radius: 50%;
-  transition: background-color .3s ease,-webkit-transform .3s ease;
-  transition: transform .3s ease,background-color .3s ease;
-  transition: transform .3s ease,background-color .3s ease,-webkit-transform .3s ease
-}
-.fls-cursor._hover .fls-cursor__pointer::after {
-  -webkit-transform: scale(.75);
-  transform: scale(.75);
-  background-color: rgba(255,255,255,.08)
-}
-.fls-cursor._active .fls-cursor__pointer::after {
-  transition-duration: .1s;
-  -webkit-transform: scale(1.4);
-  transform: scale(1.4)
+:active:not(input,textarea) {
+  cursor: url(../img/icons/cursor-active.svg) 17 17,pointer!important
 }
 .ibg {
   width: 100%;
@@ -535,22 +506,6 @@ html:has(.fls-cursor) * {
   100% {
     -webkit-transform: translateX(2rem);
     transform: translateX(2rem)
-  }
-}
-@-webkit-keyframes featherBarb {
-  30% {
-    rotate: calc(var(--dir,1)*14deg)
-  }
-  65% {
-    rotate: calc(var(--dir,1)*-5deg)
-  }
-}
-@keyframes featherBarb {
-  30% {
-    rotate: calc(var(--dir,1)*14deg)
-  }
-  65% {
-    rotate: calc(var(--dir,1)*-5deg)
   }
 }
 @-webkit-keyframes aboutCloudFloat {
@@ -911,7 +866,7 @@ html:has(.fls-cursor) * {
   align-items: center;
   margin-bottom: 0;
   padding: 1.125rem 0;
-  cursor: pointer
+  cursor: url(../img/icons/cursor-hover.svg) 12 12,pointer
 }
 ._spoller-init .footer__title::after {
   content: "";
@@ -973,7 +928,6 @@ html:has(.fls-cursor) * {
 }
 .hero {
   position: relative;
-  overflow-x: clip;
   isolation: isolate;
   background-color: #375b68
 }
@@ -1126,11 +1080,6 @@ html:has(.fls-cursor) * {
 }
 .hero__feather path {
   pointer-events: visiblePainted
-}
-.hero__feather g[mask] path {
-  transform-box: fill-box;
-  -webkit-transform-origin: 0 100%;
-  transform-origin: 0 100%
 }
 .hero__image {
   width: 100%;
@@ -1594,7 +1543,7 @@ html:has(.fls-cursor) * {
   width: 1.125rem;
   height: 1.125rem;
   border-radius: 50%;
-  cursor: pointer;
+  cursor: url(../img/icons/cursor-hover.svg) 12 12,pointer;
   background: linear-gradient(135deg,rgba(255,255,255,.1) 0,rgba(255,255,255,0) 45%,rgba(10,20,25,.2) 100%);
   box-shadow: .125rem .25rem .5rem rgba(10,20,25,.45),inset -.125rem -.1875rem .3125rem rgba(10,20,25,.35);
   opacity: .6;
@@ -2437,18 +2386,6 @@ html:has(.fls-cursor) * {
   .hero__shop:hover .hero__shop-line::after {
     -webkit-animation-play-state: paused;
     animation-play-state: paused
-  }
-  .hero__feather._ruffle g[mask] path:nth-child(odd):not(mask *) {
-    -webkit-animation: featherBarb .9s cubic-bezier(.3,.7,.4,1);
-    animation: featherBarb .9s cubic-bezier(.3,.7,.4,1)
-  }
-  .hero__feather._ruffle g[mask] path:nth-child(odd):not(mask *):nth-child(3n) {
-    -webkit-animation-delay: .06s;
-    animation-delay: .06s
-  }
-  .hero__feather._ruffle g[mask] path:nth-child(odd):not(mask *):nth-child(3n+1) {
-    -webkit-animation-delay: .12s;
-    animation-delay: .12s
   }
   .about__more:hover .about__more-text::after,
   .about__more:hover .about__more-text>span {

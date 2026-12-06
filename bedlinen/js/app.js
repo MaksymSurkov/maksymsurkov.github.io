@@ -1,25 +1,5 @@
 (() => {
     "use strict";
-    let isMobile = {
-        Android: function() {
-            return navigator.userAgent.match(/Android/i);
-        },
-        BlackBerry: function() {
-            return navigator.userAgent.match(/BlackBerry/i);
-        },
-        iOS: function() {
-            return navigator.userAgent.match(/iPhone|iPad|iPod/i);
-        },
-        Opera: function() {
-            return navigator.userAgent.match(/Opera Mini/i);
-        },
-        Windows: function() {
-            return navigator.userAgent.match(/IEMobile/i);
-        },
-        any: function() {
-            return isMobile.Android() || isMobile.BlackBerry() || isMobile.iOS() || isMobile.Opera() || isMobile.Windows();
-        }
-    };
     function addLoadedClass() {
         if (!document.documentElement.classList.contains("loading")) window.addEventListener("load", function() {
             setTimeout(function() {
@@ -460,45 +440,6 @@
             }
         });
     }
-    function customCursor(isShadowTrue) {
-        const wrapper = document.querySelector("[data-custom-cursor]") ? document.querySelector("[data-custom-cursor]") : document.documentElement;
-        if (wrapper && !isMobile.any()) {
-            const cursor = document.createElement("div");
-            cursor.classList.add("fls-cursor");
-            cursor.style.opacity = 0;
-            cursor.insertAdjacentHTML("beforeend", `<span class="fls-cursor__pointer"></span>`);
-            isShadowTrue ? cursor.insertAdjacentHTML("beforeend", `<span class="fls-cursor__shadow"></span>`) : null;
-            wrapper.append(cursor);
-            const cursorPointer = document.querySelector(".fls-cursor__pointer");
-            const cursorPointerStyle = {
-                width: cursorPointer.offsetWidth,
-                height: cursorPointer.offsetHeight
-            };
-            let cursorShadow, cursorShadowStyle;
-            if (isShadowTrue) {
-                cursorShadow = document.querySelector(".fls-cursor__shadow");
-                cursorShadowStyle = {
-                    width: cursorShadow.offsetWidth,
-                    height: cursorShadow.offsetHeight
-                };
-            }
-            function mouseActions(e) {
-                if (e.type === "mouseout") {
-                    if (!e.relatedTarget) cursor.style.opacity = 0;
-                    return;
-                } else if (e.type === "mousemove") {
-                    cursor.style.removeProperty("opacity");
-                    if (e.target.closest("button") || e.target.closest("a") || e.target.closest("input") || window.getComputedStyle(e.target).cursor !== "none" && window.getComputedStyle(e.target).cursor !== "default") cursor.classList.add("_hover"); else cursor.classList.remove("_hover");
-                } else if (e.type === "mousedown") cursor.classList.add("_active"); else if (e.type === "mouseup") cursor.classList.remove("_active");
-                cursorPointer ? cursorPointer.style.transform = `translate3d(${e.clientX - cursorPointerStyle.width / 2}px, ${e.clientY - cursorPointerStyle.height / 2}px, 0)` : null;
-                cursorShadow ? cursorShadow.style.transform = `translate3d(${e.clientX - cursorShadowStyle.width / 2}px, ${e.clientY - cursorShadowStyle.height / 2}px, 0)` : null;
-            }
-            window.addEventListener("mouseup", mouseActions);
-            window.addEventListener("mousedown", mouseActions);
-            window.addEventListener("mousemove", mouseActions);
-            window.addEventListener("mouseout", mouseActions);
-        }
-    }
     function FLS(message) {
         setTimeout(() => {
             if (window.FLS) console.log(message);
@@ -573,6 +514,7 @@
                 const paramAnimation = el.dataset.prlxA ? +el.dataset.prlxA : 50;
                 let positionX = 0, positionY = 0;
                 let coordXprocent = 0, coordYprocent = 0;
+                let running = false;
                 setMouseParallaxStyle();
                 if (paralaxMouseWrapper) mouseMoveParalax(paralaxMouseWrapper); else mouseMoveParalax();
                 function setMouseParallaxStyle() {
@@ -581,7 +523,8 @@
                     positionX += distX * paramAnimation / 1e3;
                     positionY += distY * paramAnimation / 1e3;
                     el.style.cssText = `transform: translate3D(${directionX * positionX / (paramСoefficientX / 10)}%,${directionY * positionY / (paramСoefficientY / 10)}%,0) rotate(0.02deg);`;
-                    requestAnimationFrame(setMouseParallaxStyle);
+                    running = Math.abs(distX) + Math.abs(distY) > .01;
+                    if (running) requestAnimationFrame(setMouseParallaxStyle);
                 }
                 function mouseMoveParalax(wrapper = window) {
                     wrapper.addEventListener("mousemove", function(e) {
@@ -593,6 +536,7 @@
                             const coordY = e.clientY - parallaxHeight / 2;
                             coordXprocent = coordX / parallaxWidth * 100;
                             coordYprocent = coordY / parallaxHeight * 100;
+                            if (!running) setMouseParallaxStyle();
                         }
                     });
                 }
@@ -4648,13 +4592,21 @@
             this.offset = 0;
             this.value = 0;
             this.smooth = parent.dataset.prlxSmooth ? Number(parent.dataset.prlxSmooth) : 15;
+            this.wake = () => this.animationID ??= window.requestAnimationFrame(this.animation);
             this.setEvents();
         }
         setEvents() {
-            this.animationID = window.requestAnimationFrame(this.animation);
+            this.wake();
+            window.addEventListener("scroll", this.wake, {
+                passive: true
+            });
+            window.addEventListener("resize", this.wake);
         }
         destroyEvents() {
             window.cancelAnimationFrame(this.animationID);
+            this.animationID = null;
+            window.removeEventListener("scroll", this.wake);
+            window.removeEventListener("resize", this.wake);
         }
         animationFrame() {
             const topToWindow = this.parent.getBoundingClientRect().top;
@@ -4679,7 +4631,7 @@
                 break;
             }
             this.value += (this.offset - this.value) / this.smooth;
-            this.animationID = window.requestAnimationFrame(this.animation);
+            this.animationID = Math.abs(this.offset - this.value) > .05 ? window.requestAnimationFrame(this.animation) : null;
             this.elements.forEach(el => {
                 const parameters = {
                     axis: el.dataset.axis ? el.dataset.axis : "v",
@@ -4827,71 +4779,110 @@
         moveTo(getActive());
     }
     initNavFeather();
+    const featherFiles = new Map;
+    const canRuffle = matchMedia("(any-hover: hover)").matches;
+    const rand = (a, b) => a + Math.random() * (b - a);
     async function initFeathers(box) {
-        if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
         const svgs = await Promise.all(Array.from({
             length: box.clientWidth < 768 ? 5 : 9
-        }, (_, i) => fetch(`${box.dataset.feathers}feather-${i + 1}.svg`).then(r => r.ok ? r.text() : Promise.reject()))).catch(() => null);
+        }, (_, i) => {
+            const src = `${box.dataset.feathers}feather-${i + 1}.svg`;
+            if (!featherFiles.has(src)) featherFiles.set(src, fetch(src).then(r => r.ok ? r.text() : Promise.reject()));
+            return featherFiles.get(src);
+        })).catch(() => null);
         if (!svgs) return;
-        const rand = (a, b) => a + Math.random() * (b - a);
-        const reset = (f, y) => {
-            const k = Math.min(Math.max(innerWidth / 1440, .5), 1.3);
-            f.size = rand(80, 160) * k;
-            f.amp = rand(15, 40) * k;
-            f.x = rand(f.amp, box.clientWidth - f.size - f.amp);
-            f.y = y ?? -f.size;
-            Object.assign(f, {
-                fall: rand(15, 30),
-                speed: rand(.8, 1.4),
-                phase: rand(0, 6.3),
-                rot: rand(-40, 40),
-                spin: rand(-6, 6),
-                seed: rand(0, 99),
-                push: 0
-            });
-            f.el.style.width = `${f.size}px`;
+        const B = {
+            W: box.clientWidth,
+            H: box.clientHeight
         };
-        const feathers = svgs.map(svg => {
+        B.feathers = svgs.map(svg => {
             const f = {
                 el: document.createElement("span")
             };
             f.el.className = box.dataset.featherClass;
-            f.el.innerHTML = svg.replaceAll("feather-", `${box.dataset.featherClass}-`);
+            f.el.innerHTML = svg;
+            f.svg = f.el.firstElementChild;
+            f.barbs = f.el.querySelectorAll("[data-barbs]");
             box.append(f.el);
-            reset(f, rand(0, box.clientHeight));
-            f.el.addEventListener("pointerenter", e => {
-                const r = f.el.getBoundingClientRect();
-                f.push = (r.left + r.width / 2 > e.clientX ? 1 : -1) * 150;
-                f.el.style.setProperty("--dir", Math.sign(f.push));
-                f.el.classList.remove("_ruffle");
-                void f.el.offsetWidth;
-                f.el.classList.add("_ruffle");
-            });
+            fall(f, B, rand(0, B.H));
+            f.el.addEventListener("pointerenter", e => blow(f, e));
             return f;
         });
-        let last = performance.now();
-        const tick = t => {
-            const dt = Math.min((t - last) / 1e3, .05);
-            last = t;
-            requestAnimationFrame(tick);
-            const r = box.getBoundingClientRect();
-            if (r.bottom < 0 || r.top > innerHeight) return;
-            const W = box.clientWidth, H = box.clientHeight;
-            for (const f of feathers) {
-                const air = Math.sin(t / 4500 + f.seed);
-                f.phase += f.speed * (1 + .3 * air) * dt;
-                f.y += f.fall * (1 + .3 * air) * dt;
-                f.x = Math.min(Math.max(f.x + (f.push + 5 * air) * dt, f.amp), W - f.size - f.amp);
-                f.rot += (f.spin + f.push * .5) * dt;
-                f.push *= 1 - 2 * dt;
-                if (f.y > H) reset(f);
-                const s = Math.sin(f.phase), a = f.amp * (.8 + .2 * air);
-                f.el.style.transform = `translate(${f.x + a * s}px, ${f.y - a * .3 * s * s}px) rotate(${f.rot + 10 * s}deg) ` + `rotateX(${30 * Math.cos(f.phase)}deg) rotateY(${25 * air}deg)`;
-            }
-        };
-        requestAnimationFrame(tick);
+        new ResizeObserver(() => (B.W = box.clientWidth, B.H = box.clientHeight)).observe(box);
+        new IntersectionObserver(([e]) => B.feathers.forEach(f => e.isIntersecting ? f.anim.play() : f.anim.pause())).observe(box);
     }
-    document.querySelectorAll("[data-feathers]").forEach(initFeathers);
+    function fall(f, B, y) {
+        const k = Math.min(Math.max(innerWidth / 1440, .5), 1.3);
+        const size = rand(80, 160) * k, amp = rand(15, 40) * k;
+        const speed = rand(.8, 1.4), drop = rand(15, 30), spin = rand(-6, 6), seed = rand(0, 99);
+        let x = rand(amp, B.W - size - amp), phase = rand(0, 6.3), rot = rand(-40, 40), t = 0;
+        y ??= -size;
+        const frames = [];
+        for (let i = 0; ;i++, t += .05) {
+            const air = Math.sin(t / 4.5 + seed);
+            if (i % 5 === 0) {
+                const s = Math.sin(phase), a = amp * (.8 + .2 * air);
+                frames.push({
+                    t,
+                    transform: `translate(${x + a * s}px, ${y - a * .3 * s * s}px) rotate(${rot + 10 * s}deg) rotateX(${30 * Math.cos(phase)}deg) rotateY(${25 * air}deg)`
+                });
+                if (y > B.H) break;
+            }
+            phase += speed * (1 + .3 * air) * .05;
+            y += drop * (1 + .3 * air) * .05;
+            x = Math.min(Math.max(x + 5 * air * .05, amp), B.W - size - amp);
+            rot += spin * .05;
+        }
+        const T = frames.at(-1).t;
+        f.el.style.width = `${size}px`;
+        f.push?.cancel();
+        f.pushX = f.pushR = 0;
+        const prev = f.anim;
+        f.anim = f.el.animate(frames.map(fr => ({
+            transform: fr.transform,
+            offset: fr.t / T
+        })), {
+            duration: T * 1e3,
+            fill: "forwards"
+        });
+        f.anim.onfinish = () => fall(f, B);
+        prev?.cancel();
+    }
+    function blow(f, e) {
+        const r = f.el.getBoundingClientRect();
+        const dir = r.left + r.width / 2 > e.clientX ? 1 : -1;
+        const from = getComputedStyle(f.svg).transform;
+        f.pushX += dir * 75;
+        f.pushR += dir * 35;
+        const prev = f.push;
+        f.push = f.svg.animate([ {
+            transform: from
+        }, {
+            transform: `translateX(${f.pushX}px) rotate(${f.pushR}deg)`
+        } ], {
+            duration: 1500,
+            easing: "cubic-bezier(0.2, 0.8, 0.3, 1)",
+            fill: "forwards"
+        });
+        prev?.cancel();
+        if (!canRuffle) return;
+        f.barbs.forEach(g => g.animate([ {
+            rotate: "0deg"
+        }, {
+            rotate: `${dir * 12}deg`,
+            offset: .3
+        }, {
+            rotate: `${dir * -4}deg`,
+            offset: .65
+        }, {
+            rotate: "0deg"
+        } ], {
+            duration: 900,
+            delay: g.dataset.barbs * 40,
+            easing: "cubic-bezier(0.3, 0.7, 0.4, 1)"
+        }));
+    }
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.querySelectorAll("[data-feathers]").forEach(initFeathers);
     document.querySelector(".tabs__next")?.addEventListener("click", e => {
         const active = e.currentTarget.parentElement.querySelector("._tab-active");
         const next = active.nextElementSibling.matches("[data-tabs-title]") ? active.nextElementSibling : active.parentElement.firstElementChild;
@@ -4904,7 +4895,6 @@
     spollers();
     tabs();
     showMore();
-    customCursor(false);
     formFieldsInit({
         viewPass: false,
         autoHeight: false
