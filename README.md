@@ -5,6 +5,7 @@ Live frontend projects hosted on GitHub Pages. Each folder is a separate, self-c
 | Demo | Live | What it shows | Tech |
 | --- | --- | --- | --- |
 | **Sleepy Shop** | [Open](https://maksymsurkov.github.io/bedlinen/) | Animated landing page for a fictional bed linen store (UI design by Elinaui9). Hero with falling SVG feathers that sway and react to the cursor, scroll and mouse parallax, catalog tabs, sliders. Animations pause off screen and respect reduced motion. | HTML, SCSS, JavaScript, Web Animations API, SVG, Swiper |
+| **STODOLA** | [Open](https://maksymsurkov.github.io/stodola/) | Website for a pop-rock band from Pardubice: animated preloader, custom cursor, parallax, scroll reveals and marquee. | HTML, CSS, JavaScript |
 | **Safari** | [Open](https://maksymsurkov.github.io/safari/) | Multi-page fashion store frontend built from Figma: product filters by category, size and price, form validation, interactive UI. | HTML, SCSS (BEM), JavaScript, Gulp / Webpack |
 | **Jadoo** | [Open](https://maksymsurkov.github.io/jadoo/) | Travel landing page from Figma with a slider, pop-ups, form validation, loading and pointer-driven effects. | HTML, CSS, JavaScript |
 | **Creative Thinker** | [Open](https://maksymsurkov.github.io/creativethinker/) | Responsive designer portfolio landing page from Figma with pop-ups. | HTML, CSS, JavaScript |
