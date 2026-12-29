@@ -10,7 +10,6 @@ Live frontend projects hosted on GitHub Pages. Each folder is a separate, self-c
 | **Jadoo** | [Open](https://maksymsurkov.github.io/jadoo/) | Travel landing page from Figma with a slider, pop-ups, form validation, loading and pointer-driven effects. | HTML, CSS, JavaScript |
 | **Creative Thinker** | [Open](https://maksymsurkov.github.io/creativethinker/) | Responsive designer portfolio landing page from Figma with pop-ups. | HTML, CSS, JavaScript |
 | **Viktoriia Boiko** | [Open](https://maksymsurkov.github.io/vika/) | Multi-page real estate agent website — my own UI design and frontend. | HTML, SCSS, JavaScript |
-| **DEEP** | [Open](https://maksymsurkov.github.io/deep/) | Digital agency landing page from Figma. | HTML, CSS, JavaScript |
 
 ## Preview
 
