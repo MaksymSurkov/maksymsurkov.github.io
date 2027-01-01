@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100 -100 200 200">
+<defs>
+<linearGradient id="a" gradientUnits="userSpaceOnUse" x1="-80" y1="50" x2="0" y2="0"><stop offset=".35" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="b" gradientUnits="userSpaceOnUse" x1="80" y1="-50" x2="10" y2="-6"><stop offset=".2" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<circle r="98.5" fill="#000" stroke="#fff" stroke-width="3"/>
+<g fill="none" stroke-width="1.3"><g stroke="url(#a)"><circle r="40"/><circle r="44"/><circle r="48"/><circle r="52"/><circle r="56"/><circle r="60"/><circle r="64"/><circle r="68"/><circle r="72"/><circle r="76"/><circle r="80"/><circle r="84"/><circle r="88"/><circle r="92"/></g><g stroke="url(#b)"><circle r="40"/><circle r="44"/><circle r="48"/><circle r="52"/><circle r="56"/><circle r="60"/><circle r="64"/><circle r="68"/><circle r="72"/><circle r="76"/><circle r="80"/><circle r="84"/><circle r="88"/><circle r="92"/></g></g>
+<circle r="33" fill="#fff"/><circle r="8" fill="#000"/>
+</svg>

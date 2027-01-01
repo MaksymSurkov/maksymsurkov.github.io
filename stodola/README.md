@@ -1,43 +1,31 @@
-# STODOLA — band website
+# STODOLA
 
-Web pro českou pop-rockovou kapelu STODOLA z Pardubic.
+Koncept webu pop-rockové kapely STODOLA z Pardubic. Jedna stránka bez frameworku a bez buildu.
 
-## Demo
+Živá ukázka: https://maksymsurkov.github.io/stodola/
 
-Otevřete `index.html` v prohlížeči nebo nasaďte na GitHub Pages / Netlify / Vercel.
+Koncerty, vstupenky, merch a kontakty jsou ukázkový obsah, tlačítka pro nákup a odkazy na sítě nikam nevedou.
 
-## Struktura
-
-```
-.
-├── index.html          # hlavní stránka
-├── stodola.js          # motion engine (preloader, cursor, parallax, reveal, audio, marquee)
-├── image-slot.js       # custom element pro drag-drop fotografií se savováním do localStorage
-└── assets/
-    ├── logo-white.png  # logo STODOLA pro tmavé pozadí
-    ├── vinyl.png       # vinylová deska (decorative)
-    └── photos/         # fotografie: members (5), news (3), galerie (7), hero, merch
-```
-
-## GitHub Pages
-
-1. Vytvořte repo, nahrajte celý obsah `dist/`
-2. Settings → Pages → Source: `main` branch, root
-3. Web bude dostupný na `https://<username>.github.io/<repo>/`
-
-## Custom doména
-
-`stodolaband.cz` je registrovaná. V Settings → Pages → Custom domain zadejte `stodolaband.cz`. DNS:
+## Soubory
 
 ```
-A     stodolaband.cz       → 185.199.108.153 (GitHub Pages IP)
-CNAME www.stodolaband.cz   → <username>.github.io
+index.html      obsah, meta tagy, strukturovaná data
+stodola.css     styly (BEM)
+stodola.js      preloader, kurzor, parallax, marquee, přehrávače, menu
+assets/fonts    Oswald a Roboto (variabilní woff2, latin + latin-ext)
+assets/photos   fotografie ve WebP
 ```
 
-## Editace fotografií
+## Spuštění
 
-`image-slot.js` umožňuje drag-drop fotek přímo do stránky — uloží se do `localStorage` prohlížeče. Pro permanentní změnu nahraďte soubory v `assets/photos/`.
+```bash
+python3 -m http.server 8080
+```
 
-## Licence
+a otevřít http://localhost:8080.
 
-© 2025 STODOLA
+## Poznámky
+
+- Preloader ukazuje skutečný průběh načítání. Fotky níže na stránce se načítají až při scrollování.
+- Při zapnutém omezení pohybu v systému (`prefers-reduced-motion`) se animace vypnou.
+- Na dotykových zařízeních jsou fotky barevné rovnou, bez hover efektů.
