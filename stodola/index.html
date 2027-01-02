@@ -1,468 +1,977 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="cs">
-<head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>STODOLA – pop-rocková kapela z Pardubic</title>
-<meta name="description" content="Pětičlenná pop-rocková kapela z Pardubic. Tři kytary, jeden groove. Singly Nový Ráno a Hluboká Voda, termíny tour Nahlas a Zblízka a merch." />
-<link rel="canonical" href="https://maksymsurkov.github.io/stodola/" />
-<meta name="theme-color" content="#000000" />
-<meta property="og:type" content="website" />
-<meta property="og:locale" content="cs_CZ" />
-<meta property="og:site_name" content="STODOLA" />
-<meta property="og:title" content="STODOLA – pop-rocková kapela z Pardubic" />
-<meta property="og:description" content="Pětičlenná pop-rocková kapela z Pardubic. Tři kytary, jeden groove. Singly Nový Ráno a Hluboká Voda, termíny tour Nahlas a Zblízka a merch." />
-<meta property="og:url" content="https://maksymsurkov.github.io/stodola/" />
-<meta property="og:image" content="https://maksymsurkov.github.io/stodola/assets/og-image.jpg" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="Kapela STODOLA" />
-<meta name="twitter:card" content="summary_large_image" />
-<link rel="icon" type="image/png" sizes="96x96" href="assets/favicon.png" />
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-<link rel="preload" as="font" type="font/woff2" href="assets/fonts/oswald-latin.woff2" crossorigin />
-<link rel="preload" as="font" type="font/woff2" href="assets/fonts/roboto-latin.woff2" crossorigin />
-<link rel="preload" as="image" href="assets/photos/hero.webp" fetchpriority="high" />
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "MusicGroup",
-  "name": "STODOLA",
-  "url": "https://maksymsurkov.github.io/stodola/",
-  "image": "https://maksymsurkov.github.io/stodola/assets/og-image.jpg",
-  "logo": "https://maksymsurkov.github.io/stodola/assets/logo-circle.png",
-  "description": "Pětičlenná pop-rocková kapela z Pardubic. Tři kytary, jeden groove. Singly Nový Ráno a Hluboká Voda, termíny tour Nahlas a Zblízka a merch.",
-  "genre": [
-    "Pop rock",
-    "Indie"
-  ],
-  "foundingDate": "2024",
-  "foundingLocation": {
-    "@type": "City",
-    "name": "Pardubice"
-  },
-  "track": [
-    {
-      "@type": "MusicRecording",
-      "name": "Nový Ráno"
-    },
-    {
-      "@type": "MusicRecording",
-      "name": "Hluboká Voda"
-    }
-  ]
-}
-</script>
-<noscript><style>[data-reveal]{opacity:1!important}.split-line__inner{transform:none!important}.preloader{display:none!important}</style></noscript>
-<link rel="stylesheet" href="stodola.css" />
-</head>
-<body class="page">
-<a class="skip-link" href="#obsah">Přeskočit na obsah</a>
-
-<!-- ICONS -->
-<svg class="sprite" aria-hidden="true">
-  <symbol id="icon-arrow-diagonal" viewBox="0 0 24 24"><path d="M10 4h10v10M20 4 4 20"/></symbol>
-  <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M14 5l7 7-7 7M21 12H2"/></symbol>
-</svg>
-
-<div class="grain" aria-hidden="true"></div>
-<div class="vignette" aria-hidden="true"></div>
-<div class="cursor" aria-hidden="true">
-  <div class="cursor__ring"></div>
-  <div class="cursor__dot"></div>
-</div>
-<div class="scroll-progress" aria-hidden="true"></div>
-
-<!-- PRELOADER -->
-<div class="preloader" aria-hidden="true">
-  <div class="preloader__logo"></div>
-  <div class="preloader__count">000</div>
-  <div class="preloader__bar"><span class="preloader__bar-fill"></span></div>
-  <div class="preloader__label">Ladíme gramofon…</div>
-</div>
-
-<!-- NAV -->
-<nav class="nav" aria-label="Hlavní navigace">
-  <a href="#top" class="nav__logo" data-cursor="Nahoru"><span class="nav__logo-icon"></span> STODOLA</a>
-  <div class="nav__links">
-    <a class="nav__link" href="#uvod">Úvod</a>
-    <a class="nav__link" href="#o-kapele">O&nbsp;kapele</a>
-    <a class="nav__link" href="#hudba">Hudba</a>
-    <a class="nav__link" href="#koncerty">Koncerty</a>
-    <a class="nav__link" href="#novinky">Novinky</a>
-    <a class="nav__link" href="#galerie">Galerie</a>
-    <a class="nav__link" href="#merch">Merch</a>
-    <a class="nav__link" href="#kontakt">Kontakt</a>
-  </div>
-  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu"><span class="burger__line"></span></button>
-</nav>
-<nav class="mobile-menu" id="mobile-menu" aria-label="Mobilní menu">
-  <a class="mobile-menu__link" href="#uvod">Úvod</a>
-  <a class="mobile-menu__link" href="#o-kapele">O&nbsp;kapele</a>
-  <a class="mobile-menu__link" href="#hudba">Hudba</a>
-  <a class="mobile-menu__link" href="#koncerty">Koncerty</a>
-  <a class="mobile-menu__link" href="#novinky">Novinky</a>
-  <a class="mobile-menu__link" href="#galerie">Galerie</a>
-  <a class="mobile-menu__link" href="#merch">Merch</a>
-  <a class="mobile-menu__link" href="#kontakt">Kontakt</a>
-</nav>
-
-<main class="page__main" id="obsah" tabindex="-1">
-
-<!-- HERO -->
-<header class="hero" id="top">
-  <div class="hero__bg" aria-hidden="true">
-    <div class="hero__photo" data-mouse="28" data-scroll="0.3"></div>
-  </div>
-
-  <div class="hero__content">
-    <h1 class="hero__title">
-      <span class="visually-hidden">Stodola</span>
-      <span class="hero__letter" aria-hidden="true" data-hero="500">S</span>
-      <span class="hero__letter" aria-hidden="true" data-hero="560">T</span>
-      <span class="hero__vinyl" aria-hidden="true" data-hero="620"><span class="hero__vinyl-disc" data-spin="5"></span></span>
-      <span class="hero__letter" aria-hidden="true" data-hero="680">D</span>
-      <span class="hero__letter" aria-hidden="true" data-hero="740">O</span>
-      <span class="hero__letter" aria-hidden="true" data-hero="800">L</span>
-      <span class="hero__letter" aria-hidden="true" data-hero="860">A</span>
-    </h1>
-    <div class="hero__taglines" data-hero="1000">
-      <span class="hero__tagline">Tři kytary, jeden groove.</span>
-      <span class="hero__divider"></span>
-      <span class="hero__tagline">Nový Ráno · Hluboká Voda</span>
-    </div>
-    <div class="hero__actions" data-hero="1120">
-      <a class="btn btn--solid" href="#hudba" data-magnetic="0.35" data-cursor="Přehrát"><span class="btn__dot"></span> <span class="btn__text">Poslechnout hudbu</span></a>
-      <a class="btn" href="#o-kapele" data-magnetic="0.35"><span class="btn__text">O&nbsp;kapele</span><svg class="icon btn__icon" aria-hidden="true"><use href="#icon-arrow-right"/></svg></a>
-    </div>
-  </div>
-
-  <div class="hero__meta">
-    <span class="hero__meta-item" data-hero="1240">Pop-rock / Indie</span>
-    <span class="hero__meta-item" data-hero="1320">Est. 2024</span>
-  </div>
-
-  <div class="scroll-cue" aria-hidden="true"><span class="scroll-cue__text">Scroll</span><span class="scroll-cue__line"></span></div>
-</header>
-
-<!-- MARQUEE: write each item once, stodola.js clones the set to fill any width.
-     data-fls-marquee-speed: 1000 = 100px/s · -direction="right" · -space: gap in px · -pause: stop on hover
-     -scroll: page scroll sets the direction -->
-<div class="marquee" aria-hidden="true">
-  <div class="marquee__photos">
-    <i class="marquee__photo marquee__photo--active" style="background-image:url('assets/photos/strip-1.webp')"></i>
-    <!-- data-bg: loaded after the page itself, so the preloader does not wait for them -->
-    <i class="marquee__photo" data-bg="assets/photos/strip-2.webp"></i>
-    <i class="marquee__photo" data-bg="assets/photos/strip-3.webp"></i>
-    <i class="marquee__photo" data-bg="assets/photos/strip-4.webp"></i>
-  </div>
-  <div class="marquee__light"></div>
-  <div class="marquee__line" data-fls-marquee data-fls-marquee-speed="900" data-fls-marquee-scroll>
-    <span class="marquee__item">Pět lidí</span><i class="marquee__disc"></i>
-    <span class="marquee__item">Tři kytary</span><i class="marquee__disc"></i>
-    <span class="marquee__item">Dva singly</span><i class="marquee__disc"></i>
-    <span class="marquee__item">Jeden groove</span><i class="marquee__disc"></i>
-    <span class="marquee__item">Nahlas &amp; Zblízka</span><i class="marquee__disc"></i>
-    <span class="marquee__item">Stodola</span><i class="marquee__disc"></i>
-  </div>
-</div>
-
-<!-- ÚVOD -->
-<section class="section intro" id="uvod">
-  <div class="container">
-    <div class="section__head">
-      <div class="section__heading">
-        <div class="section__label" data-reveal>Úvod</div>
-        <h2 class="intro__statement" data-split>Spojujeme energii<br/>kytarového pop-rocku<br/>s&nbsp;atmosférou <em class="intro__accent">moderního indie.</em></h2>
-      </div>
-    </div>
-
-    <div class="intro__grid">
-      <p class="intro__text" data-reveal>STODOLA je <strong class="accent">česká pětičlenná kapela z&nbsp;Pardubic</strong>. Naše tvorba stojí na silných melodiích, výrazných refrénech a&nbsp;živém kapelovém zvuku, který drží propojení třech kytar a&nbsp;vypravěčského zpěvu. Písně zachycují momenty každodenního života – od naděje a&nbsp;nových začátků až po introspektivní témata.</p>
-      <div class="links" data-reveal="100">
-        <a class="links__item" href="#" data-cursor="Otevřít"><span class="links__text">Spotify</span><svg class="icon links__arrow" aria-hidden="true"><use href="#icon-arrow-diagonal"/></svg></a>
-        <a class="links__item" href="#" data-cursor="Otevřít"><span class="links__text">Instagram</span><svg class="icon links__arrow" aria-hidden="true"><use href="#icon-arrow-diagonal"/></svg></a>
-        <a class="links__item" href="#" data-cursor="Otevřít"><span class="links__text">YouTube</span><svg class="icon links__arrow" aria-hidden="true"><use href="#icon-arrow-diagonal"/></svg></a>
-        <a class="links__item" href="#" data-cursor="Otevřít"><span class="links__text">Facebook</span><svg class="icon links__arrow" aria-hidden="true"><use href="#icon-arrow-diagonal"/></svg></a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- O KAPELE -->
-<section class="section about" id="o-kapele">
-  <div class="container about__container">
-    <div class="section__head">
-      <div class="section__heading">
-        <div class="section__label" data-reveal>O&nbsp;kapele</div>
-        <h2 class="section__title" data-split>Pětka<br/>v&nbsp;plné palbě</h2>
-      </div>
-      <p class="section__text about__lead" data-reveal="120">Navazujeme na tradici domácího pop-rocku, ale držíme se moderního zvuku blízkého současné indie scéně – s&nbsp;vlastním, autentickým výrazem.</p>
-    </div>
-
-    <div class="about__grid">
-      <div class="about__story" data-reveal>
-        <p class="about__paragraph">Začínali jsme jako parta muzikantů, které spojila chuť hrát naživo a&nbsp;psát vlastní věci v&nbsp;češtině. Postupně z&nbsp;toho vznikl zvuk, který stojí na třech kytarách, pevné rytmice a&nbsp;melodii, co se drží.</p>
-        <p class="about__paragraph">První dva singly – <strong class="accent">Nový Ráno</strong> a <strong class="accent">Hluboká Voda</strong> – ukazují obě strany kapely: energii i&nbsp;citlivost, refrén i&nbsp;prostor.</p>
-      </div>
-      <dl class="facts" data-reveal="120">
-        <div class="facts__item"><dt class="facts__label">Původ</dt><dd class="facts__value">Pardubice<small class="facts__note">Česká republika</small></dd></div>
-        <div class="facts__item"><dt class="facts__label">Žánr</dt><dd class="facts__value">Pop-rock · Indie<small class="facts__note">Tři kytary, vypravěčský zpěv</small></dd></div>
-        <div class="facts__item"><dt class="facts__label">Sestava</dt><dd class="facts__value">5 členů<small class="facts__note">Zpěv · 2× sólová kytara · basa · bicí</small></dd></div>
-      </dl>
-    </div>
-
-    <div class="members">
-      <article class="member" data-reveal><div class="member__line"></div><img class="member__photo" src="assets/photos/member-martin.webp" alt="Martin, zpěv a kytara" width="640" height="960" loading="lazy" decoding="async" /><div class="member__info"><div class="member__number">01</div><h3 class="member__name">Martin</h3><div class="member__role">Zpěv · kytara</div></div></article>
-      <article class="member" data-reveal="80"><div class="member__line"></div><img class="member__photo" src="assets/photos/member-richard.webp" alt="Richard, sólová kytara" width="640" height="960" loading="lazy" decoding="async" /><div class="member__info"><div class="member__number">02</div><h3 class="member__name">Richard</h3><div class="member__role">Sólová kytara</div></div></article>
-      <article class="member" data-reveal="160"><div class="member__line"></div><img class="member__photo" src="assets/photos/member-lukas.webp" alt="Lukáš, sólová kytara" width="640" height="960" loading="lazy" decoding="async" /><div class="member__info"><div class="member__number">03</div><h3 class="member__name">Lukáš</h3><div class="member__role">Sólová kytara</div></div></article>
-      <article class="member" data-reveal="240"><div class="member__line"></div><img class="member__photo" src="assets/photos/member-honza.webp" alt="Honza, baskytara" width="640" height="960" loading="lazy" decoding="async" /><div class="member__info"><div class="member__number">04</div><h3 class="member__name">Honza</h3><div class="member__role">Baskytara</div></div></article>
-      <article class="member" data-reveal="320"><div class="member__line"></div><img class="member__photo" src="assets/photos/member-david.webp" alt="David, bicí" width="640" height="960" loading="lazy" decoding="async" /><div class="member__info"><div class="member__number">05</div><h3 class="member__name">David</h3><div class="member__role">Bicí</div></div></article>
-    </div>
-  </div>
-</section>
-
-<!-- HUDBA -->
-<section class="section music" id="hudba">
-  <div class="container">
-    <div class="section__head">
-      <div class="section__heading">
-        <div class="section__label" data-reveal>Hudba</div>
-        <h2 class="section__title" data-split>Singly &amp;<br/>nahrávky</h2>
-      </div>
-      <p class="section__text" data-reveal="120">Klikni na přehrání a&nbsp;sleduj, jak deska naskočí. Dva singly jsou venku, další skladba vzniká ve studiu.</p>
-    </div>
-
-    <div class="tracks">
-      <div class="track" data-reveal>
-        <span class="track__number">01</span>
-        <span class="track__disc"></span>
-        <div class="track__name">Nový Ráno<span class="track__meta">Singl · 2025</span></div>
-        <canvas class="track__wave" aria-hidden="true"></canvas>
-        <button class="track__button" type="button" data-title="Nový Ráno" aria-label="Přehrát Nový Ráno">
-          <svg class="track__icon track__icon--play" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-          <svg class="track__icon track__icon--pause" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
-        </button>
-      </div>
-      <div class="track" data-reveal="80">
-        <span class="track__number">02</span>
-        <span class="track__disc"></span>
-        <div class="track__name">Hluboká Voda<span class="track__meta">Singl · 2025</span></div>
-        <canvas class="track__wave" aria-hidden="true"></canvas>
-        <button class="track__button" type="button" data-title="Hluboká Voda" aria-label="Přehrát Hluboká Voda">
-          <svg class="track__icon track__icon--play" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-          <svg class="track__icon track__icon--pause" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
-        </button>
-      </div>
-      <div class="track track--soon" data-reveal="160">
-        <span class="track__number">03</span>
-        <span class="track__disc track__disc--muted"></span>
-        <div class="track__name">Připravujeme…<span class="track__meta">Ve studiu</span></div>
-        <canvas class="track__wave" aria-hidden="true"></canvas>
-        <button class="track__button" type="button" aria-label="Připravujeme" disabled>
-          <svg class="track__icon track__icon--play" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg>
-        </button>
-      </div>
-    </div>
-
-    <div class="platforms">
-      <a class="platforms__item" data-reveal href="#" data-cursor="Otevřít"><span class="platforms__name">Spotify</span><svg class="icon platforms__arrow" aria-hidden="true"><use href="#icon-arrow-diagonal"/></svg></a>
-      <a class="platforms__item" data-reveal="60" href="#" data-cursor="Otevřít"><span class="platforms__name">Apple Music</span><svg class="icon platforms__arrow" aria-hidden="true"><use href="#icon-arrow-diagonal"/></svg></a>
-      <a class="platforms__item" data-reveal="120" href="#" data-cursor="Otevřít"><span class="platforms__name">YouTube</span><svg class="icon platforms__arrow" aria-hidden="true"><use href="#icon-arrow-diagonal"/></svg></a>
-      <a class="platforms__item" data-reveal="180" href="#" data-cursor="Otevřít"><span class="platforms__name">SoundCloud</span><svg class="icon platforms__arrow" aria-hidden="true"><use href="#icon-arrow-diagonal"/></svg></a>
-    </div>
-  </div>
-</section>
-
-<!-- KONCERTY -->
-<section class="section concerts" id="koncerty">
-  <div class="container">
-    <div class="section__head">
-      <div class="section__heading">
-        <div class="section__label" data-reveal>Koncerty</div>
-        <h2 class="section__title" data-split>Deset měst,<br/>jeden groove</h2>
-      </div>
-      <p class="section__text" data-reveal="120">Tour Nahlas a&nbsp;Zblízka začíná 24. dubna doma v&nbsp;Pardubicích a&nbsp;končí 16. května v&nbsp;Kolíně.</p>
-    </div>
-
-    <article class="ticket" data-reveal>
-      <div class="ticket__main">
-        <div class="ticket__heading">
-          <h3 class="ticket__title">Nahlas a&nbsp;Zblízka</h3>
-          <p class="ticket__subtitle">První koncert tour 2026</p>
-        </div>
-        <img class="ticket__logo" src="assets/logo-circle.png" alt="" width="400" height="400" />
-        <div class="ticket__info">
-          <div class="ticket__date">24.4.2026<br/>19:30</div>
-          <div class="ticket__place">Restaurant La Rivière<br/>Labská 12, Pardubice</div>
-        </div>
-        <a class="btn btn--solid ticket__buy" href="#" data-cursor="Koupit"><span class="btn__text">Koupit vstupenku</span></a>
-      </div>
-      <div class="ticket__stub" aria-hidden="true"><div class="ticket__barcode"></div><div class="ticket__number">240426-118</div></div>
-    </article>
-
-    <ul class="concerts__list" data-reveal="100">
-      <li class="concerts__item"><a class="concerts__row" href="#" data-cursor="Koupit"><time class="concerts__date" datetime="2026-04-24">24.4.</time><span class="concerts__place"><span class="concerts__city">Pardubice</span><span class="concerts__day">pátek</span></span><span class="concerts__action">Vstupenky<svg class="icon concerts__arrow" aria-hidden="true"><use href="#icon-arrow-diagonal"/></svg></span></a></li>
-      <li class="concerts__item"><a class="concerts__row" href="#" data-cursor="Koupit"><time class="concerts__date" datetime="2026-04-26">26.4.</time><span class="concerts__place"><span class="concerts__city">Chrudim</span><span class="concerts__day">neděle</span></span><span class="concerts__action">Vstupenky<svg class="icon concerts__arrow" aria-hidden="true"><use href="#icon-arrow-diagonal"/></svg></span></a></li>
-      <li class="concerts__item"><a class="concerts__row" href="#" data-cursor="Koupit"><time class="concerts__date" datetime="2026-04-28">28.4.</time><span class="concerts__place"><span class="concerts__city">Přelouč</span><span class="concerts__day">úterý</span></span><span class="concerts__action">Vstupenky<svg class="icon concerts__arrow" aria-hidden="true"><use href="#icon-arrow-diagonal"/></svg></span></a></li>
-      <li class="concerts__item"><a class="concerts__row" href="#" data-cursor="Koupit"><time class="concerts__date" datetime="2026-04-30">30.4.</time><span class="concerts__place"><span class="concerts__city">Holice</span><span class="concerts__day">čtvrtek</span></span><span class="concerts__action">Vstupenky<svg class="icon concerts__arrow" aria-hidden="true"><use href="#icon-arrow-diagonal"/></svg></span></a></li>
-      <li class="concerts__item"><div class="concerts__row concerts__row--soldout"><time class="concerts__date" datetime="2026-05-03">03.5.</time><span class="concerts__place"><span class="concerts__city">Hradec Králové</span><span class="concerts__day">neděle</span></span><span class="concerts__action">Vyprodáno</span></div></li>
-      <li class="concerts__item"><a class="concerts__row" href="#" data-cursor="Koupit"><time class="concerts__date" datetime="2026-05-05">05.5.</time><span class="concerts__place"><span class="concerts__city">Nový Bydžov</span><span class="concerts__day">úterý</span></span><span class="concerts__action">Vstupenky<svg class="icon concerts__arrow" aria-hidden="true"><use href="#icon-arrow-diagonal"/></svg></span></a></li>
-      <li class="concerts__item"><a class="concerts__row" href="#" data-cursor="Koupit"><time class="concerts__date" datetime="2026-05-07">07.5.</time><span class="concerts__place"><span class="concerts__city">Jaroměř</span><span class="concerts__day">čtvrtek</span></span><span class="concerts__action">Vstupenky<svg class="icon concerts__arrow" aria-hidden="true"><use href="#icon-arrow-diagonal"/></svg></span></a></li>
-      <li class="concerts__item"><a class="concerts__row" href="#" data-cursor="Koupit"><time class="concerts__date" datetime="2026-05-10">10.5.</time><span class="concerts__place"><span class="concerts__city">Náchod</span><span class="concerts__day">neděle</span></span><span class="concerts__action">Vstupenky<svg class="icon concerts__arrow" aria-hidden="true"><use href="#icon-arrow-diagonal"/></svg></span></a></li>
-      <li class="concerts__item"><a class="concerts__row" href="#" data-cursor="Koupit"><time class="concerts__date" datetime="2026-05-13">13.5.</time><span class="concerts__place"><span class="concerts__city">Poděbrady</span><span class="concerts__day">středa</span></span><span class="concerts__action">Vstupenky<svg class="icon concerts__arrow" aria-hidden="true"><use href="#icon-arrow-diagonal"/></svg></span></a></li>
-      <li class="concerts__item"><a class="concerts__row" href="#" data-cursor="Koupit"><time class="concerts__date" datetime="2026-05-16">16.5.</time><span class="concerts__place"><span class="concerts__city">Kolín</span><span class="concerts__day">sobota</span></span><span class="concerts__action">Vstupenky<svg class="icon concerts__arrow" aria-hidden="true"><use href="#icon-arrow-diagonal"/></svg></span></a></li>
-    </ul>
-  </div>
-</section>
-
-<!-- NOVINKY -->
-<section class="section news" id="novinky">
-  <div class="container">
-    <div class="section__head">
-      <div class="section__heading">
-        <div class="section__label" data-reveal>Novinky</div>
-        <h2 class="section__title" data-split>Co se děje</h2>
-      </div>
-      <p class="section__text" data-reveal="120">Nové singly, práce ve studiu a&nbsp;koncerty.</p>
-    </div>
-
-    <div class="news__grid">
-      <article class="news-card" data-reveal>
-        <div class="news-card__cover"><span class="news-card__tag">Singl</span><img class="news-card__photo" src="assets/photos/news-single.webp" alt="Hlava elektrické kytary zblízka" width="1200" height="800" loading="lazy" decoding="async" /></div>
-        <div class="news-card__body"><div class="news-card__date">2025</div><h3 class="news-card__title">Vychází singl „Hluboká Voda“</h3><p class="news-card__excerpt">Druhá vydaná skladba ukazuje introspektivní stranu kapely. K&nbsp;poslechu na všech platformách.</p><a class="news-card__more" href="#" data-cursor="Číst">Číst víc <svg class="icon news-card__arrow" aria-hidden="true"><use href="#icon-arrow-right"/></svg><span class="visually-hidden">: Vychází singl Hluboká Voda</span></a></div>
-      </article>
-      <article class="news-card" data-reveal="90">
-        <div class="news-card__cover"><span class="news-card__tag">Studio</span><img class="news-card__photo" src="assets/photos/news-studio.webp" alt="Zkušebna s bicími, zesilovači a kytarami" width="1200" height="800" loading="lazy" decoding="async" /></div>
-        <div class="news-card__body"><div class="news-card__date">Připravujeme</div><h3 class="news-card__title">Pracujeme na nových skladbách</h3><p class="news-card__excerpt">Ve studiu pilujeme další materiál – energii, melodie a&nbsp;aranže. První ukázky brzy na sítích.</p><a class="news-card__more" href="#" data-cursor="Číst">Číst víc <svg class="icon news-card__arrow" aria-hidden="true"><use href="#icon-arrow-right"/></svg><span class="visually-hidden">: Pracujeme na nových skladbách</span></a></div>
-      </article>
-      <article class="news-card" data-reveal="180">
-        <div class="news-card__cover"><span class="news-card__tag">Live</span><img class="news-card__photo" src="assets/photos/news-tour.webp" alt="Pětice muzikantů v oblecích s kytarami" width="1200" height="800" loading="lazy" decoding="async" /></div>
-        <div class="news-card__body"><div class="news-card__date">Tour 2026</div><h3 class="news-card__title">Vyrážíme na tour</h3><p class="news-card__excerpt">Nahlas a&nbsp;Zblízka: deset měst od Pardubic po Kolín. Termíny a&nbsp;vstupenky najdete v&nbsp;sekci Koncerty.</p><a class="news-card__more" href="#koncerty" data-cursor="Číst">Číst víc <svg class="icon news-card__arrow" aria-hidden="true"><use href="#icon-arrow-right"/></svg><span class="visually-hidden">: Vyrážíme na tour</span></a></div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- GALERIE -->
-<section class="section gallery" id="galerie">
-  <div class="container">
-    <div class="section__head">
-      <div class="section__heading">
-        <div class="section__label" data-reveal>Galerie</div>
-        <h2 class="section__title" data-split>Foto &amp;<br/>backstage</h2>
-      </div>
-      <p class="section__text" data-reveal="120">Momentky z&nbsp;koncertů, ze zkušebny a&nbsp;ze studia.</p>
-    </div>
-
-    <div class="gallery__grid">
-      <figure class="gallery__item" data-reveal data-parallax="0.06"><img class="gallery__photo" src="assets/photos/gallery-1.webp" alt="Kapela sedí na zelené pohovce" width="1600" height="1067" loading="lazy" decoding="async" /><figcaption class="gallery__caption">Kapela</figcaption></figure>
-      <figure class="gallery__item" data-reveal="80" data-parallax="0.12"><img class="gallery__photo" src="assets/photos/gallery-2.webp" alt="Světle zelená elektrická kytara na stojanu" width="900" height="1350" loading="lazy" decoding="async" /><figcaption class="gallery__caption">Kytara</figcaption></figure>
-      <figure class="gallery__item" data-reveal data-parallax="0.1"><img class="gallery__photo" src="assets/photos/gallery-3.webp" alt="Bubeník při hře z profilu" width="900" height="1350" loading="lazy" decoding="async" /><figcaption class="gallery__caption">Bubeník</figcaption></figure>
-      <figure class="gallery__item" data-reveal="80" data-parallax="0.05"><img class="gallery__photo" src="assets/photos/gallery-4.webp" alt="Bicí souprava shora s paličkami na virblu" width="1280" height="853" loading="lazy" decoding="async" /><figcaption class="gallery__caption">Bicí</figcaption></figure>
-      <figure class="gallery__item" data-reveal="160" data-parallax="0.14"><img class="gallery__photo" src="assets/photos/gallery-5.webp" alt="Mikrofon na stojanu, v pozadí rozostřená světla" width="1280" height="853" loading="lazy" decoding="async" /><figcaption class="gallery__caption">Mikrofon</figcaption></figure>
-      <figure class="gallery__item" data-reveal data-parallax="0.08"><img class="gallery__photo" src="assets/photos/gallery-6.webp" alt="Zpěvák s kytarou u mikrofonu, vedle něj baskytarista" width="1280" height="853" loading="lazy" decoding="async" /><figcaption class="gallery__caption">Zkouška</figcaption></figure>
-      <figure class="gallery__item" data-reveal="80" data-parallax="0.05"><img class="gallery__photo" src="assets/photos/gallery-7.webp" alt="Kapela s nástroji ve studiu" width="1600" height="1067" loading="lazy" decoding="async" /><figcaption class="gallery__caption">Ve studiu</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<!-- MERCH -->
-<section class="section merch" id="merch">
-  <div class="container merch__container">
-    <div class="section__head">
-      <div class="section__heading">
-        <div class="section__label merch__label" data-reveal>Merch</div>
-        <h2 class="section__title" data-split>Nahlas<br/>&amp; Zblízka</h2>
-      </div>
-      <p class="section__text merch__lead" data-reveal="120">Limitované tour-tričko 2026. Černá bavlna, logo na hrudi, na zádech celý plán dat.</p>
-    </div>
-
-    <div class="merch__banner" data-reveal>
-      <img class="merch__banner-image" src="assets/photos/merch.webp" alt="Černé tričko STODOLA Tour Tee 2026: přední strana, vzor a zadní strana s termíny tour" width="1600" height="661" loading="lazy" decoding="async" />
-    </div>
-
-    <div class="merch__grid">
-      <div class="product" data-reveal="80">
-        <h3 class="product__title">STODOLA Tour Tee 2026</h3>
-        <p class="product__specs">100% organická bavlna · 180 g/m² · regular fit. Tisk na hrudi (logo) a&nbsp;na zádech (textura + termíny tour). Vyrobeno v&nbsp;ČR.</p>
-        <div class="product__sizes" role="radiogroup" aria-label="Velikost">
-          <label class="product__size" data-cursor=""><input class="product__size-input" type="radio" name="size" value="S"/><span class="product__size-text">S</span></label>
-          <label class="product__size" data-cursor=""><input class="product__size-input" type="radio" name="size" value="M"/><span class="product__size-text">M</span></label>
-          <label class="product__size" data-cursor=""><input class="product__size-input" type="radio" name="size" value="L"/><span class="product__size-text">L</span></label>
-          <label class="product__size" data-cursor=""><input class="product__size-input" type="radio" name="size" value="XL"/><span class="product__size-text">XL</span></label>
-          <label class="product__size" data-cursor=""><input class="product__size-input" type="radio" name="size" value="XXL"/><span class="product__size-text">XXL</span></label>
-        </div>
-        <div class="product__order">
-          <div class="product__price">
-            <span class="product__price-value">650 Kč</span>
-            <span class="product__price-note">vč. DPH · doprava ČR/SK</span>
-          </div>
-          <a class="btn btn--solid product__buy" href="#" data-cursor="Objednat"><span class="btn__dot"></span> <span class="btn__text">Objednat</span></a>
-        </div>
-      </div>
-
-      <div class="tour" data-reveal="160">
-        <div class="tour__title">Termíny tour 2026</div>
-        <ol class="tour__list">
-          <li class="tour__item"><span class="tour__date">24.4.</span><span class="tour__city">Pardubice</span></li>
-          <li class="tour__item"><span class="tour__date">26.4.</span><span class="tour__city">Chrudim</span></li>
-          <li class="tour__item"><span class="tour__date">28.4.</span><span class="tour__city">Přelouč</span></li>
-          <li class="tour__item"><span class="tour__date">30.4.</span><span class="tour__city">Holice</span></li>
-          <li class="tour__item"><span class="tour__date">03.5.</span><span class="tour__city">Hradec Králové</span></li>
-          <li class="tour__item"><span class="tour__date">05.5.</span><span class="tour__city">Nový Bydžov</span></li>
-          <li class="tour__item"><span class="tour__date">07.5.</span><span class="tour__city">Jaroměř</span></li>
-          <li class="tour__item"><span class="tour__date">10.5.</span><span class="tour__city">Náchod</span></li>
-          <li class="tour__item"><span class="tour__date">13.5.</span><span class="tour__city">Poděbrady</span></li>
-          <li class="tour__item"><span class="tour__date">16.5.</span><span class="tour__city">Kolín</span></li>
-        </ol>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- KONTAKT -->
-<section class="section contact" id="kontakt">
-  <div class="contact__watermark" aria-hidden="true">STODOLA</div>
-  <div class="container">
-    <div class="contact__grid">
-      <div class="contact__info">
-        <div class="section__label" data-reveal>Kontakt</div>
-        <h2 class="contact__title" data-reveal="60"><em class="contact__accent">Booking,</em><br/>spolupráce,<br/>info.</h2>
-        <p class="contact__text" data-reveal="120">Zajímá vás koncert, spolupráce nebo se chcete jen ozvat? Napište – odpovídáme rychle.</p>
-        <div class="contact__socials" data-reveal="180">
-          <a class="contact__social" href="#" data-cursor="Otevřít">Instagram</a>
-          <a class="contact__social" href="#" data-cursor="Otevřít">Facebook</a>
-          <a class="contact__social" href="#" data-cursor="Otevřít">YouTube</a>
-          <a class="contact__social" href="#" data-cursor="Otevřít">Spotify</a>
-        </div>
-      </div>
-      <div class="contact__cards">
-        <a class="contact-card" data-reveal href="mailto:info@stodolaband.cz" data-cursor="Napsat">
-          <div class="contact-card__body"><div class="contact-card__label">E-mail</div><div class="contact-card__value">info@stodolaband.cz</div></div>
-          <span class="contact-card__icon" aria-hidden="true"><svg class="contact-card__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5l9 6.5 9-6.5"/><rect x="3" y="5" width="18" height="14" rx="1.5"/></svg></span>
-        </a>
-        <a class="contact-card" data-reveal="80" href="mailto:booking@stodolaband.cz" data-cursor="Napsat">
-          <div class="contact-card__body"><div class="contact-card__label">Booking</div><div class="contact-card__value">booking@stodolaband.cz</div></div>
-          <span class="contact-card__icon" aria-hidden="true"><svg class="contact-card__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5l7 7-7 7M21 12H2"/></svg></span>
-        </a>
-        <div class="contact-card" data-reveal="160">
-          <div class="contact-card__body"><div class="contact-card__label">Sídlo</div><div class="contact-card__value">Pardubice, CZ</div></div>
-          <span class="contact-card__icon" aria-hidden="true"><svg class="contact-card__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-7.5-7-12a7 7 0 1114 0c0 4.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.4" fill="currentColor"/></svg></span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-</main>
-
-<footer class="footer">
-  <div class="footer__brand"><span class="footer__logo"></span><span class="footer__copy">© <span class="footer__year">2026</span> STODOLA</span></div>
-  <div class="footer__text">Pop-rock · Pardubice</div>
-  <div class="footer__text">Všechna práva vyhrazena</div>
-</footer>
-
-<script src="stodola.js"></script>
-</body>
+	<head>
+		<style data-fls-preloader="false">
+			body > *:not(.fls-preloader) {opacity: 0;visibility: hidden;}[data-fls-preloader-loaded] body > *:not(.fls-preloader) {transition: opacity 0.5s ease 0s;opacity: 1;visibility: visible;}
+		</style>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>STODOLA – pop-rocková kapela z Pardubic</title>
+		<meta name="description" content="Pětičlenná pop-rocková kapela z Pardubic. Tři kytary, jeden groove. Singly Nový Ráno a Hluboká Voda, termíny tour Nahlas a Zblízka a merch.">
+		<link rel="canonical" href="https://maksymsurkov.github.io/stodola/">
+		<meta name="theme-color" content="#000000">
+		<meta property="og:type" content="website">
+		<meta property="og:locale" content="cs_CZ">
+		<meta property="og:site_name" content="STODOLA">
+		<meta property="og:title" content="STODOLA – pop-rocková kapela z Pardubic">
+		<meta property="og:description" content="Pětičlenná pop-rocková kapela z Pardubic. Tři kytary, jeden groove. Singly Nový Ráno a Hluboká Voda, termíny tour Nahlas a Zblízka a merch.">
+		<meta property="og:url" content="https://maksymsurkov.github.io/stodola/">
+		<meta property="og:image" content="https://maksymsurkov.github.io/stodola/assets/img/og-image.jpg">
+		<meta property="og:image:width" content="1200">
+		<meta property="og:image:height" content="630">
+		<meta property="og:image:alt" content="Kapela STODOLA">
+		<meta name="twitter:card" content="summary_large_image">
+		<link rel="preload" href="./assets/fonts/Roboto-SemiBold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/Roboto-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/Roboto-Medium.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/Oswald-SemiBold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/Oswald-Medium.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/Oswald-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="icon" type="image/png" sizes="96x96" href="./assets/img/favicon.png">
+		<link rel="apple-touch-icon" href="./assets/img/apple-touch-icon.png">
+		<noscript>
+			<style>
+				body > * {opacity: 1 !important;visibility: visible !important;}[data-fls-watcher] {opacity: 1 !important;transform: none !important;}
+			</style>
+		</noscript>
+		<script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MusicGroup",
+        "name": "STODOLA",
+        "url": "https://maksymsurkov.github.io/stodola/",
+        "image": "https://maksymsurkov.github.io/stodola/assets/img/og-image.jpg",
+        "description": "Pětičlenná pop-rocková kapela z Pardubic. Tři kytary, jeden groove. Singly Nový Ráno a Hluboká Voda, termíny tour Nahlas a Zblízka a merch.",
+        "genre": ["Pop rock", "Indie"],
+        "foundingDate": "2024",
+        "foundingLocation": {
+          "@type": "City",
+          "name": "Pardubice"
+        },
+        "track": [{
+            "@type": "MusicRecording",
+            "name": "Nový Ráno"
+          },
+          {
+            "@type": "MusicRecording",
+            "name": "Hluboká Voda"
+          }
+        ]
+      }
+		</script>
+		<script type="module" crossorigin="" src="./js/app.min.js?v=1798833965894"></script>
+		<link rel="stylesheet" crossorigin="" href="./css/app.min.css?v=1798833965894">
+	</head>
+	<body>
+		<a class="skip-link" href="#obsah">Přeskočit na obsah</a>
+		<div data-fls-cursor="" data-fls-cursor-shadow="" class="wrapper">
+			<header data-fls-header="" data-fls-header-scroll="40" data-fls-lp="" class="header">
+				<div class="header__container">
+					<a href="#top" data-fls-scrollto="#top" class="header__logo">
+						<img class="header__icon" alt="" width="400" height="400" src="./assets/img/logo.webp">
+						<span class="header__name">STODOLA</span>
+					</a>
+					<div class="header__menu menu">
+						<button type="button" data-fls-menu="" class="menu__icon icon-menu" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+							<span></span>
+						</button>
+						<nav class="menu__body" id="menu" aria-label="Hlavní navigace">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a href="#uvod" data-fls-scrollto="#uvod" class="menu__link">Úvod</a>
+								</li>
+								<li class="menu__item">
+									<a href="#o-kapele" data-fls-scrollto="#o-kapele" class="menu__link">O kapele</a>
+								</li>
+								<li class="menu__item">
+									<a href="#hudba" data-fls-scrollto="#hudba" class="menu__link">Hudba</a>
+								</li>
+								<li class="menu__item">
+									<a href="#koncerty" data-fls-scrollto="#koncerty" class="menu__link">Koncerty</a>
+								</li>
+								<li class="menu__item">
+									<a href="#novinky" data-fls-scrollto="#novinky" class="menu__link">Novinky</a>
+								</li>
+								<li class="menu__item">
+									<a href="#galerie" data-fls-scrollto="#galerie" class="menu__link">Galerie</a>
+								</li>
+								<li class="menu__item">
+									<a href="#merch" data-fls-scrollto="#merch" class="menu__link">Merch</a>
+								</li>
+								<li class="menu__item">
+									<a href="#kontakt" data-fls-scrollto="#kontakt" class="menu__link">Kontakt</a>
+								</li>
+							</ul>
+						</nav>
+					</div>
+				</div>
+			</header>
+			<main class="page" id="obsah" tabindex="-1">
+				<section data-fls-hero="" class="hero" id="top">
+					<div data-fls-parallax-parent="" data-fls-parallax-center="top" data-fls-parallax-smooth="5" class="hero__bg" aria-hidden="true">
+						<div data-fls-parallax="" data-fls-parallax-direction="+" data-fls-parallax-coefficient="3.3" class="hero__layer">
+							<div data-fls-mouse="" data-fls-mouse-cx="500" data-fls-mouse-cy="500" class="hero__photo">
+								<img class="hero__image" alt="" width="1920" height="1280" fetchpriority="high" src="./assets/img/hero.webp">
+							</div>
+						</div>
+					</div>
+					<div class="hero__container">
+						<div class="hero__content">
+							<h1 data-fls-shine="" class="hero__title">
+								<span class="visually-hidden">Stodola</span>
+								<span data-fls-shine-item="" class="hero__letter" aria-hidden="true">S</span>
+								<span data-fls-shine-item="" class="hero__letter" aria-hidden="true">T</span>
+								<span data-fls-shine-item="" data-fls-scrollspeed="" class="hero__vinyl" aria-hidden="true">
+									<img class="hero__disc" alt="" width="640" height="640" src="./assets/img/vinyl.webp">
+								</span>
+								<span data-fls-shine-item="" class="hero__letter" aria-hidden="true">D</span>
+								<span data-fls-shine-item="" class="hero__letter" aria-hidden="true">O</span>
+								<span data-fls-shine-item="" class="hero__letter" aria-hidden="true">L</span>
+								<span data-fls-shine-item="" class="hero__letter" aria-hidden="true">A</span>
+							</h1>
+							<div class="hero__taglines">
+								<p class="hero__tagline">Tři kytary, jeden groove.</p>
+								<p class="hero__tagline">Nový Ráno · Hluboká Voda</p>
+							</div>
+							<div class="hero__actions">
+								<a href="#hudba" data-fls-scrollto="#hudba" data-fls-cursor-label="Přehrát" data-fls-button="" class="button button--solid">
+									<span class="button__text">Poslechnout hudbu</span>
+								</a>
+								<a href="#o-kapele" data-fls-scrollto="#o-kapele" data-fls-button="" class="button">
+									<span class="button__text">O&nbsp;kapele</span>
+									<svg class="button__icon icon" aria-hidden="true">
+										<use xlink:href="./assets/img/spritemap.svg#sprite-arrow-right"></use>
+									</svg>
+								</a>
+							</div>
+						</div>
+						<div class="hero__meta">
+							<span class="hero__note">Pop-rock / Indie</span>
+							<span class="hero__note">Est. 2024</span>
+						</div>
+						<div class="hero__scroll" aria-hidden="true">Scroll</div>
+					</div>
+				</section>
+				<div data-fls-shine="" class="marquee" aria-hidden="true">
+					<div class="marquee__photos">
+						<img class="marquee__photo" alt="" width="1920" height="800" loading="lazy" src="./assets/img/strip-1.webp">
+						<img class="marquee__photo" alt="" width="1920" height="800" loading="lazy" src="./assets/img/strip-2.webp">
+						<img class="marquee__photo" alt="" width="1920" height="800" loading="lazy" src="./assets/img/strip-3.webp">
+						<img class="marquee__photo" alt="" width="1920" height="800" loading="lazy" src="./assets/img/strip-4.webp">
+					</div>
+					<div class="marquee__light"></div>
+					<div data-fls-marquee="" data-fls-marquee-speed="900" data-fls-scrollspeed="" class="marquee__line">
+						<span class="marquee__item">Pět lidí</span>
+						<span class="marquee__disc"></span>
+						<span class="marquee__item">Tři kytary</span>
+						<span class="marquee__disc"></span>
+						<span class="marquee__item">Dva singly</span>
+						<span class="marquee__disc"></span>
+						<span class="marquee__item">Jeden groove</span>
+						<span class="marquee__disc"></span>
+						<span class="marquee__item">Nahlas &amp; Zblízka</span>
+						<span class="marquee__disc"></span>
+						<span class="marquee__item">Stodola</span>
+						<span class="marquee__disc"></span>
+					</div>
+				</div>
+				<section data-fls-intro="" data-fls-watcher="navigator" class="intro section" id="uvod">
+					<div class="intro__container">
+						<div class="section__head">
+							<div class="section__heading">
+								<p class="section__label">Úvod</p>
+								<h2 data-fls-splittype="" data-fls-watcher="" data-fls-watcher-once="" class="intro__title">
+									Spojujeme energii
+									<br>
+									kytarového pop-rocku
+									<br>
+									s&nbsp;atmosférou
+									<span class="intro__accent">moderního indie.</span>
+								</h2>
+							</div>
+						</div>
+						<div class="intro__body">
+							<p data-fls-watcher="fade" data-fls-watcher-once="" class="intro__text">
+								STODOLA je
+								<strong class="accent">česká pětičlenná kapela z&nbsp;Pardubic.</strong>
+								Naše tvorba stojí na silných melodiích, výrazných refrénech a&nbsp;živém kapelovém zvuku, který drží propojení třech kytar a&nbsp;vypravěčského zpěvu. Písně zachycují momenty každodenního života – od naděje a&nbsp;nových začátků až po introspektivní témata.
+							</p>
+							<ul data-fls-watcher="fade" data-fls-watcher-once="" class="intro__links">
+								<li class="intro__item">
+									<a href="#" data-fls-cursor-label="Otevřít" class="intro__link">
+										Spotify
+										<svg class="intro__arrow icon" aria-hidden="true">
+											<use xlink:href="./assets/img/spritemap.svg#sprite-arrow-diagonal"></use>
+										</svg>
+									</a>
+								</li>
+								<li class="intro__item">
+									<a href="#" data-fls-cursor-label="Otevřít" class="intro__link">
+										Instagram
+										<svg class="intro__arrow icon" aria-hidden="true">
+											<use xlink:href="./assets/img/spritemap.svg#sprite-arrow-diagonal"></use>
+										</svg>
+									</a>
+								</li>
+								<li class="intro__item">
+									<a href="#" data-fls-cursor-label="Otevřít" class="intro__link">
+										YouTube
+										<svg class="intro__arrow icon" aria-hidden="true">
+											<use xlink:href="./assets/img/spritemap.svg#sprite-arrow-diagonal"></use>
+										</svg>
+									</a>
+								</li>
+								<li class="intro__item">
+									<a href="#" data-fls-cursor-label="Otevřít" class="intro__link">
+										Facebook
+										<svg class="intro__arrow icon" aria-hidden="true">
+											<use xlink:href="./assets/img/spritemap.svg#sprite-arrow-diagonal"></use>
+										</svg>
+									</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</section>
+				<section data-fls-about="" data-fls-watcher="navigator" class="about section" id="o-kapele">
+					<div class="about__container">
+						<div class="section__head">
+							<div class="section__heading">
+								<p class="section__label">O&nbsp;kapele</p>
+								<h2 data-fls-splittype="" data-fls-watcher="" data-fls-watcher-once="" class="section__title">
+									Pětka
+									<br>
+									v&nbsp;plné palbě
+								</h2>
+							</div>
+							<p data-fls-watcher="fade" data-fls-watcher-once="" class="section__text">
+								Navazujeme na tradici domácího pop-rocku, ale držíme se moderního zvuku blízkého současné indie scéně – s&nbsp;vlastním, autentickým výrazem.
+							</p>
+						</div>
+						<div class="about__body">
+							<div data-fls-watcher="fade" data-fls-watcher-once="" class="about__story">
+								<p class="about__text">
+									Začínali jsme jako parta muzikantů, které spojila chuť hrát naživo a&nbsp;psát vlastní věci v&nbsp;češtině. Postupně z&nbsp;toho vznikl zvuk, který stojí na třech kytarách, pevné rytmice a&nbsp;melodii, co se drží.
+								</p>
+								<p class="about__text">
+									První dva singly –
+									<strong class="accent">Nový Ráno</strong>
+									a
+									<strong class="accent">Hluboká Voda</strong>
+									– ukazují obě strany kapely: energii i&nbsp;citlivost, refrén i&nbsp;prostor.
+								</p>
+							</div>
+							<dl data-fls-watcher="fade" data-fls-watcher-once="" class="facts">
+								<div class="facts__item">
+									<dt class="facts__label">Původ</dt>
+									<dd class="facts__value">
+										Pardubice
+										<small class="facts__note">Česká republika</small>
+									</dd>
+								</div>
+								<div class="facts__item">
+									<dt class="facts__label">Žánr</dt>
+									<dd class="facts__value">
+										Pop-rock · Indie
+										<small class="facts__note">Tři kytary, vypravěčský zpěv</small>
+									</dd>
+								</div>
+								<div class="facts__item">
+									<dt class="facts__label">Sestava</dt>
+									<dd class="facts__value">
+										5 členů
+										<small class="facts__note">Zpěv · 2× sólová kytara · basa · bicí</small>
+									</dd>
+								</div>
+							</dl>
+						</div>
+						<ul class="about__members">
+							<li data-fls-watcher="fade" data-fls-watcher-once="" class="member">
+								<img class="member__photo" alt="Martin, zpěv a kytara" width="640" height="960" loading="lazy" src="./assets/img/member-martin.webp">
+								<div class="member__info">
+									<span class="member__number">01</span>
+									<h3 class="member__name">Martin</h3>
+									<p class="member__role">Zpěv · kytara</p>
+								</div>
+							</li>
+							<li data-fls-watcher="fade" data-fls-watcher-once="" class="member">
+								<img class="member__photo" alt="Richard, sólová kytara" width="640" height="960" loading="lazy" src="./assets/img/member-richard.webp">
+								<div class="member__info">
+									<span class="member__number">02</span>
+									<h3 class="member__name">Richard</h3>
+									<p class="member__role">Sólová kytara</p>
+								</div>
+							</li>
+							<li data-fls-watcher="fade" data-fls-watcher-once="" class="member">
+								<img class="member__photo" alt="Lukáš, sólová kytara" width="640" height="960" loading="lazy" src="./assets/img/member-lukas.webp">
+								<div class="member__info">
+									<span class="member__number">03</span>
+									<h3 class="member__name">Lukáš</h3>
+									<p class="member__role">Sólová kytara</p>
+								</div>
+							</li>
+							<li data-fls-watcher="fade" data-fls-watcher-once="" class="member">
+								<img class="member__photo" alt="Honza, baskytara" width="640" height="960" loading="lazy" src="./assets/img/member-honza.webp">
+								<div class="member__info">
+									<span class="member__number">04</span>
+									<h3 class="member__name">Honza</h3>
+									<p class="member__role">Baskytara</p>
+								</div>
+							</li>
+							<li data-fls-watcher="fade" data-fls-watcher-once="" class="member">
+								<img class="member__photo" alt="David, bicí" width="640" height="960" loading="lazy" src="./assets/img/member-david.webp">
+								<div class="member__info">
+									<span class="member__number">05</span>
+									<h3 class="member__name">David</h3>
+									<p class="member__role">Bicí</p>
+								</div>
+							</li>
+						</ul>
+					</div>
+				</section>
+				<section data-fls-music="" data-fls-watcher="navigator" class="music section" id="hudba">
+					<div class="music__container">
+						<div class="section__head">
+							<div class="section__heading">
+								<p class="section__label">Hudba</p>
+								<h2 data-fls-splittype="" data-fls-watcher="" data-fls-watcher-once="" class="section__title">
+									Singly &amp;
+									<br>
+									nahrávky
+								</h2>
+							</div>
+							<p data-fls-watcher="fade" data-fls-watcher-once="" class="section__text">
+								Klikni na přehrání a&nbsp;sleduj, jak deska naskočí. Dva singly jsou venku, další skladba vzniká ve studiu.
+							</p>
+						</div>
+						<ul class="music__list">
+							<li data-fls-watcher="fade" data-fls-watcher-once="" class="music__item">
+								<div data-fls-music-track="" class="track">
+									<span class="track__number">01</span>
+									<span class="track__disc"></span>
+									<div class="track__name">
+										Nový Ráno
+										<span class="track__note">Singl · 2025</span>
+									</div>
+									<canvas class="track__wave" aria-hidden="true"></canvas>
+									<button type="button" class="track__button" aria-label="Přehrát Nový Ráno" data-title="Nový Ráno">
+										<svg class="track__icon track__icon--play" aria-hidden="true">
+											<use xlink:href="./assets/img/spritemap.svg#sprite-play"></use>
+										</svg>
+										<svg class="track__icon track__icon--pause" aria-hidden="true">
+											<use xlink:href="./assets/img/spritemap.svg#sprite-pause"></use>
+										</svg>
+									</button>
+								</div>
+							</li>
+							<li data-fls-watcher="fade" data-fls-watcher-once="" class="music__item">
+								<div data-fls-music-track="" class="track">
+									<span class="track__number">02</span>
+									<span class="track__disc"></span>
+									<div class="track__name">
+										Hluboká Voda
+										<span class="track__note">Singl · 2025</span>
+									</div>
+									<canvas class="track__wave" aria-hidden="true"></canvas>
+									<button type="button" class="track__button" aria-label="Přehrát Hluboká Voda" data-title="Hluboká Voda">
+										<svg class="track__icon track__icon--play" aria-hidden="true">
+											<use xlink:href="./assets/img/spritemap.svg#sprite-play"></use>
+										</svg>
+										<svg class="track__icon track__icon--pause" aria-hidden="true">
+											<use xlink:href="./assets/img/spritemap.svg#sprite-pause"></use>
+										</svg>
+									</button>
+								</div>
+							</li>
+							<li data-fls-watcher="fade" data-fls-watcher-once="" class="music__item">
+								<div data-fls-music-track="" class="track track--soon">
+									<span class="track__number">03</span>
+									<span class="track__disc"></span>
+									<div class="track__name">
+										Připravujeme…
+										<span class="track__note">Ve studiu</span>
+									</div>
+									<canvas class="track__wave" aria-hidden="true"></canvas>
+									<button type="button" class="track__button" aria-label="Připravujeme" disabled>
+										<svg class="track__icon" aria-hidden="true">
+											<use xlink:href="./assets/img/spritemap.svg#sprite-clock"></use>
+										</svg>
+									</button>
+								</div>
+							</li>
+						</ul>
+						<ul data-fls-watcher="fade" data-fls-watcher-once="" class="music__platforms">
+							<li class="music__platform">
+								<a href="#" data-fls-cursor-label="Otevřít" class="platform">
+									<span class="platform__name">Spotify</span>
+									<svg class="platform__arrow icon" aria-hidden="true">
+										<use xlink:href="./assets/img/spritemap.svg#sprite-arrow-diagonal"></use>
+									</svg>
+								</a>
+							</li>
+							<li class="music__platform">
+								<a href="#" data-fls-cursor-label="Otevřít" class="platform">
+									<span class="platform__name">Apple Music</span>
+									<svg class="platform__arrow icon" aria-hidden="true">
+										<use xlink:href="./assets/img/spritemap.svg#sprite-arrow-diagonal"></use>
+									</svg>
+								</a>
+							</li>
+							<li class="music__platform">
+								<a href="#" data-fls-cursor-label="Otevřít" class="platform">
+									<span class="platform__name">YouTube</span>
+									<svg class="platform__arrow icon" aria-hidden="true">
+										<use xlink:href="./assets/img/spritemap.svg#sprite-arrow-diagonal"></use>
+									</svg>
+								</a>
+							</li>
+							<li class="music__platform">
+								<a href="#" data-fls-cursor-label="Otevřít" class="platform">
+									<span class="platform__name">SoundCloud</span>
+									<svg class="platform__arrow icon" aria-hidden="true">
+										<use xlink:href="./assets/img/spritemap.svg#sprite-arrow-diagonal"></use>
+									</svg>
+								</a>
+							</li>
+						</ul>
+					</div>
+				</section>
+				<section data-fls-concerts="" data-fls-watcher="navigator" class="concerts section" id="koncerty">
+					<div class="concerts__container">
+						<div class="section__head">
+							<div class="section__heading">
+								<p class="section__label">Koncerty</p>
+								<h2 data-fls-splittype="" data-fls-watcher="" data-fls-watcher-once="" class="section__title">
+									Deset měst,
+									<br>
+									jeden groove
+								</h2>
+							</div>
+							<p data-fls-watcher="fade" data-fls-watcher-once="" class="section__text">
+								Tour Nahlas a&nbsp;Zblízka začíná 24. dubna doma v&nbsp;Pardubicích a&nbsp;končí 16. května v&nbsp;Kolíně.
+							</p>
+						</div>
+						<article data-fls-watcher="fade" data-fls-watcher-once="" class="ticket">
+							<div class="ticket__main">
+								<div class="ticket__heading">
+									<h3 class="ticket__title">Nahlas a&nbsp;Zblízka</h3>
+									<p class="ticket__subtitle">První koncert tour 2026</p>
+								</div>
+								<img class="ticket__logo" alt="" width="400" height="400" loading="lazy" src="./assets/img/logo.webp">
+								<div class="ticket__info">
+									<p class="ticket__date">
+										24.4.2026
+										<br>
+										19:30
+									</p>
+									<p class="ticket__place">
+										Restaurant La Rivière
+										<br>
+										Labská 12, Pardubice
+									</p>
+								</div>
+								<a href="#" data-fls-cursor-label="Koupit" data-fls-button="" class="ticket__buy button button--solid">
+									<span class="button__text">Koupit vstupenku</span>
+								</a>
+							</div>
+							<div class="ticket__stub" aria-hidden="true">
+								<div class="ticket__barcode"></div>
+								<div class="ticket__number">240426-118</div>
+							</div>
+						</article>
+						<ul data-fls-watcher="fade" data-fls-watcher-once="" class="concerts__list">
+							<li class="concerts__item">
+								<a href="#" data-fls-cursor-label="Koupit" class="concert">
+									<time class="concert__date" datetime="2026-04-24">24.4.</time>
+									<span class="concert__place">
+										<span class="concert__city">Pardubice</span>
+										<span class="concert__day">pátek</span>
+									</span>
+									<span class="concert__action">
+										Vstupenky
+										<svg class="concert__arrow icon" aria-hidden="true">
+											<use xlink:href="./assets/img/spritemap.svg#sprite-arrow-diagonal"></use>
+										</svg>
+									</span>
+								</a>
+							</li>
+							<li class="concerts__item">
+								<a href="#" data-fls-cursor-label="Koupit" class="concert">
+									<time class="concert__date" datetime="2026-04-26">26.4.</time>
+									<span class="concert__place">
+										<span class="concert__city">Chrudim</span>
+										<span class="concert__day">neděle</span>
+									</span>
+									<span class="concert__action">
+										Vstupenky
+										<svg class="concert__arrow icon" aria-hidden="true">
+											<use xlink:href="./assets/img/spritemap.svg#sprite-arrow-diagonal"></use>
+										</svg>
+									</span>
+								</a>
+							</li>
+							<li class="concerts__item">
+								<a href="#" data-fls-cursor-label="Koupit" class="concert">
+									<time class="concert__date" datetime="2026-04-28">28.4.</time>
+									<span class="concert__place">
+										<span class="concert__city">Přelouč</span>
+										<span class="concert__day">úterý</span>
+									</span>
+									<span class="concert__action">
+										Vstupenky
+										<svg class="concert__arrow icon" aria-hidden="true">
+											<use xlink:href="./assets/img/spritemap.svg#sprite-arrow-diagonal"></use>
+										</svg>
+									</span>
+								</a>
+							</li>
+							<li class="concerts__item">
+								<a href="#" data-fls-cursor-label="Koupit" class="concert">
+									<time class="concert__date" datetime="2026-04-30">30.4.</time>
+									<span class="concert__place">
+										<span class="concert__city">Holice</span>
+										<span class="concert__day">čtvrtek</span>
+									</span>
+									<span class="concert__action">
+										Vstupenky
+										<svg class="concert__arrow icon" aria-hidden="true">
+											<use xlink:href="./assets/img/spritemap.svg#sprite-arrow-diagonal"></use>
+										</svg>
+									</span>
+								</a>
+							</li>
+							<li class="concerts__item">
+								<div class="concert concert--soldout">
+									<time class="concert__date" datetime="2026-05-03">03.5.</time>
+									<span class="concert__place">
+										<span class="concert__city">Hradec Králové</span>
+										<span class="concert__day">neděle</span>
+									</span>
+									<span class="concert__action">Vyprodáno</span>
+								</div>
+							</li>
+							<li class="concerts__item">
+								<a href="#" data-fls-cursor-label="Koupit" class="concert">
+									<time class="concert__date" datetime="2026-05-05">05.5.</time>
+									<span class="concert__place">
+										<span class="concert__city">Nový Bydžov</span>
+										<span class="concert__day">úterý</span>
+									</span>
+									<span class="concert__action">
+										Vstupenky
+										<svg class="concert__arrow icon" aria-hidden="true">
+											<use xlink:href="./assets/img/spritemap.svg#sprite-arrow-diagonal"></use>
+										</svg>
+									</span>
+								</a>
+							</li>
+							<li class="concerts__item">
+								<a href="#" data-fls-cursor-label="Koupit" class="concert">
+									<time class="concert__date" datetime="2026-05-07">07.5.</time>
+									<span class="concert__place">
+										<span class="concert__city">Jaroměř</span>
+										<span class="concert__day">čtvrtek</span>
+									</span>
+									<span class="concert__action">
+										Vstupenky
+										<svg class="concert__arrow icon" aria-hidden="true">
+											<use xlink:href="./assets/img/spritemap.svg#sprite-arrow-diagonal"></use>
+										</svg>
+									</span>
+								</a>
+							</li>
+							<li class="concerts__item">
+								<a href="#" data-fls-cursor-label="Koupit" class="concert">
+									<time class="concert__date" datetime="2026-05-10">10.5.</time>
+									<span class="concert__place">
+										<span class="concert__city">Náchod</span>
+										<span class="concert__day">neděle</span>
+									</span>
+									<span class="concert__action">
+										Vstupenky
+										<svg class="concert__arrow icon" aria-hidden="true">
+											<use xlink:href="./assets/img/spritemap.svg#sprite-arrow-diagonal"></use>
+										</svg>
+									</span>
+								</a>
+							</li>
+							<li class="concerts__item">
+								<a href="#" data-fls-cursor-label="Koupit" class="concert">
+									<time class="concert__date" datetime="2026-05-13">13.5.</time>
+									<span class="concert__place">
+										<span class="concert__city">Poděbrady</span>
+										<span class="concert__day">středa</span>
+									</span>
+									<span class="concert__action">
+										Vstupenky
+										<svg class="concert__arrow icon" aria-hidden="true">
+											<use xlink:href="./assets/img/spritemap.svg#sprite-arrow-diagonal"></use>
+										</svg>
+									</span>
+								</a>
+							</li>
+							<li class="concerts__item">
+								<a href="#" data-fls-cursor-label="Koupit" class="concert">
+									<time class="concert__date" datetime="2026-05-16">16.5.</time>
+									<span class="concert__place">
+										<span class="concert__city">Kolín</span>
+										<span class="concert__day">sobota</span>
+									</span>
+									<span class="concert__action">
+										Vstupenky
+										<svg class="concert__arrow icon" aria-hidden="true">
+											<use xlink:href="./assets/img/spritemap.svg#sprite-arrow-diagonal"></use>
+										</svg>
+									</span>
+								</a>
+							</li>
+						</ul>
+					</div>
+				</section>
+				<section data-fls-news="" data-fls-watcher="navigator" class="news section" id="novinky">
+					<div class="news__container">
+						<div class="section__head">
+							<div class="section__heading">
+								<p class="section__label">Novinky</p>
+								<h2 data-fls-splittype="" data-fls-watcher="" data-fls-watcher-once="" class="section__title">Co se děje</h2>
+							</div>
+							<p data-fls-watcher="fade" data-fls-watcher-once="" class="section__text">Nové singly, práce ve studiu a&nbsp;koncerty.</p>
+						</div>
+						<ul class="news__list">
+							<li data-fls-watcher="fade" data-fls-watcher-once="" class="news__item">
+								<article class="news-card">
+									<div class="news-card__cover">
+										<img class="news-card__photo" alt="Hlava elektrické kytary zblízka" width="1200" height="800" loading="lazy" src="./assets/img/news-single.webp">
+										<span class="news-card__tag">Singl</span>
+									</div>
+									<div class="news-card__body">
+										<p class="news-card__date">2025</p>
+										<h3 class="news-card__title">
+											<a href="#" data-fls-cursor-label="Číst" class="news-card__link">Vychází singl „Hluboká Voda“</a>
+										</h3>
+										<p class="news-card__text">
+											Druhá vydaná skladba ukazuje introspektivní stranu kapely. K poslechu na všech platformách.
+										</p>
+										<span class="news-card__more" aria-hidden="true">
+											Číst víc
+											<svg class="news-card__arrow icon">
+												<use xlink:href="./assets/img/spritemap.svg#sprite-arrow-right"></use>
+											</svg>
+										</span>
+									</div>
+								</article>
+							</li>
+							<li data-fls-watcher="fade" data-fls-watcher-once="" class="news__item">
+								<article class="news-card">
+									<div class="news-card__cover">
+										<img class="news-card__photo" alt="Zkušebna s bicími, zesilovači a kytarami" width="1200" height="800" loading="lazy" src="./assets/img/news-studio.webp">
+										<span class="news-card__tag">Studio</span>
+									</div>
+									<div class="news-card__body">
+										<p class="news-card__date">Připravujeme</p>
+										<h3 class="news-card__title">
+											<a href="#" data-fls-cursor-label="Číst" class="news-card__link">Pracujeme na nových skladbách</a>
+										</h3>
+										<p class="news-card__text">
+											Ve studiu pilujeme další materiál – energii, melodie a aranže. První ukázky brzy na sítích.
+										</p>
+										<span class="news-card__more" aria-hidden="true">
+											Číst víc
+											<svg class="news-card__arrow icon">
+												<use xlink:href="./assets/img/spritemap.svg#sprite-arrow-right"></use>
+											</svg>
+										</span>
+									</div>
+								</article>
+							</li>
+							<li data-fls-watcher="fade" data-fls-watcher-once="" class="news__item">
+								<article class="news-card">
+									<div class="news-card__cover">
+										<img class="news-card__photo" alt="Pětice muzikantů v oblecích s kytarami" width="1200" height="800" loading="lazy" src="./assets/img/news-tour.webp">
+										<span class="news-card__tag">Live</span>
+									</div>
+									<div class="news-card__body">
+										<p class="news-card__date">Tour 2026</p>
+										<h3 class="news-card__title">
+											<a href="#koncerty" data-fls-cursor-label="Číst" class="news-card__link">Vyrážíme na tour</a>
+										</h3>
+										<p class="news-card__text">
+											Nahlas a Zblízka: deset měst od Pardubic po Kolín. Termíny a vstupenky najdete v sekci Koncerty.
+										</p>
+										<span class="news-card__more" aria-hidden="true">
+											Číst víc
+											<svg class="news-card__arrow icon">
+												<use xlink:href="./assets/img/spritemap.svg#sprite-arrow-right"></use>
+											</svg>
+										</span>
+									</div>
+								</article>
+							</li>
+						</ul>
+					</div>
+				</section>
+				<section data-fls-backstage="" data-fls-watcher="navigator" class="backstage section" id="galerie">
+					<div class="backstage__container">
+						<div class="section__head">
+							<div class="section__heading">
+								<p class="section__label">Galerie</p>
+								<h2 data-fls-splittype="" data-fls-watcher="" data-fls-watcher-once="" class="section__title">
+									Foto &amp;
+									<br>
+									backstage
+								</h2>
+							</div>
+							<p data-fls-watcher="fade" data-fls-watcher-once="" class="section__text">Momentky z&nbsp;koncertů, ze zkušebny a&nbsp;ze studia.</p>
+						</div>
+						<ul data-fls-gallery="" class="backstage__list">
+							<li data-fls-watcher="fade" data-fls-watcher-once="" data-fls-parallax-parent="" data-fls-parallax-smooth="8" class="backstage__item">
+								<a href="./assets/img/gallery-1.webp" data-fls-cursor-label="Zvětšit" data-fls-cursor-solid="" class="backstage__link">
+									<span data-fls-parallax="" data-fls-parallax-fit="" data-fls-parallax-direction="+" class="backstage__layer">
+										<img class="backstage__photo" alt="Kapela sedí na zelené pohovce" width="1600" height="1067" loading="lazy" src="./assets/img/gallery-1.webp">
+									</span>
+									<span class="backstage__caption" aria-hidden="true">Kapela</span>
+								</a>
+							</li>
+							<li data-fls-watcher="fade" data-fls-watcher-once="" data-fls-parallax-parent="" data-fls-parallax-smooth="8" class="backstage__item">
+								<a href="./assets/img/gallery-2.webp" data-fls-cursor-label="Zvětšit" data-fls-cursor-solid="" class="backstage__link">
+									<span data-fls-parallax="" data-fls-parallax-fit="" data-fls-parallax-direction="+" class="backstage__layer">
+										<img class="backstage__photo" alt="Světle zelená elektrická kytara na stojanu" width="900" height="1350" loading="lazy" src="./assets/img/gallery-2.webp">
+									</span>
+									<span class="backstage__caption" aria-hidden="true">Kytara</span>
+								</a>
+							</li>
+							<li data-fls-watcher="fade" data-fls-watcher-once="" data-fls-parallax-parent="" data-fls-parallax-smooth="8" class="backstage__item">
+								<a href="./assets/img/gallery-3.webp" data-fls-cursor-label="Zvětšit" data-fls-cursor-solid="" class="backstage__link">
+									<span data-fls-parallax="" data-fls-parallax-fit="" data-fls-parallax-direction="+" class="backstage__layer">
+										<img class="backstage__photo" alt="Bubeník při hře z profilu" width="900" height="1350" loading="lazy" src="./assets/img/gallery-3.webp">
+									</span>
+									<span class="backstage__caption" aria-hidden="true">Bubeník</span>
+								</a>
+							</li>
+							<li data-fls-watcher="fade" data-fls-watcher-once="" data-fls-parallax-parent="" data-fls-parallax-smooth="8" class="backstage__item">
+								<a href="./assets/img/gallery-4.webp" data-fls-cursor-label="Zvětšit" data-fls-cursor-solid="" class="backstage__link">
+									<span data-fls-parallax="" data-fls-parallax-fit="" data-fls-parallax-direction="+" class="backstage__layer">
+										<img class="backstage__photo" alt="Bicí souprava shora s paličkami na virblu" width="1280" height="853" loading="lazy" src="./assets/img/gallery-4.webp">
+									</span>
+									<span class="backstage__caption" aria-hidden="true">Bicí</span>
+								</a>
+							</li>
+							<li data-fls-watcher="fade" data-fls-watcher-once="" data-fls-parallax-parent="" data-fls-parallax-smooth="8" class="backstage__item">
+								<a href="./assets/img/gallery-5.webp" data-fls-cursor-label="Zvětšit" data-fls-cursor-solid="" class="backstage__link">
+									<span data-fls-parallax="" data-fls-parallax-fit="" data-fls-parallax-direction="+" class="backstage__layer">
+										<img class="backstage__photo" alt="Mikrofon na stojanu, v pozadí rozostřená světla" width="1280" height="853" loading="lazy" src="./assets/img/gallery-5.webp">
+									</span>
+									<span class="backstage__caption" aria-hidden="true">Mikrofon</span>
+								</a>
+							</li>
+							<li data-fls-watcher="fade" data-fls-watcher-once="" data-fls-parallax-parent="" data-fls-parallax-smooth="8" class="backstage__item">
+								<a href="./assets/img/gallery-6.webp" data-fls-cursor-label="Zvětšit" data-fls-cursor-solid="" class="backstage__link">
+									<span data-fls-parallax="" data-fls-parallax-fit="" data-fls-parallax-direction="+" class="backstage__layer">
+										<img class="backstage__photo" alt="Zpěvák s kytarou u mikrofonu, vedle něj baskytarista" width="1280" height="853" loading="lazy" src="./assets/img/gallery-6.webp">
+									</span>
+									<span class="backstage__caption" aria-hidden="true">Zkouška</span>
+								</a>
+							</li>
+							<li data-fls-watcher="fade" data-fls-watcher-once="" data-fls-parallax-parent="" data-fls-parallax-smooth="8" class="backstage__item">
+								<a href="./assets/img/gallery-7.webp" data-fls-cursor-label="Zvětšit" data-fls-cursor-solid="" class="backstage__link">
+									<span data-fls-parallax="" data-fls-parallax-fit="" data-fls-parallax-direction="+" class="backstage__layer">
+										<img class="backstage__photo" alt="Kapela s nástroji ve studiu" width="1600" height="1067" loading="lazy" src="./assets/img/gallery-7.webp">
+									</span>
+									<span class="backstage__caption" aria-hidden="true">Ve studiu</span>
+								</a>
+							</li>
+						</ul>
+					</div>
+				</section>
+				<section data-fls-merch="" data-fls-watcher="navigator" class="merch section" id="merch">
+					<div class="merch__container">
+						<div class="section__head">
+							<div class="section__heading">
+								<p class="section__label">Merch</p>
+								<h2 data-fls-splittype="" data-fls-watcher="" data-fls-watcher-once="" class="section__title">
+									Nahlas
+									<br>
+									&amp; Zblízka
+								</h2>
+							</div>
+							<p data-fls-watcher="fade" data-fls-watcher-once="" class="section__text">
+								Limitované tour-tričko 2026. Černá bavlna, logo na hrudi, na zádech celý plán dat.
+							</p>
+						</div>
+						<div data-fls-watcher="fade" data-fls-watcher-once="" class="merch__banner">
+							<img class="merch__image" alt="Černé tričko STODOLA Tour Tee 2026: přední strana, vzor a zadní strana s termíny tour" width="1600" height="661" loading="lazy" src="./assets/img/merch.webp">
+						</div>
+						<div class="merch__body">
+							<div data-fls-watcher="fade" data-fls-watcher-once="" class="product">
+								<h3 class="product__title">STODOLA Tour Tee 2026</h3>
+								<p class="product__text">
+									100% organická bavlna · 180 g/m² · regular fit. Tisk na hrudi (logo) a&nbsp;na zádech (textura + termíny tour). Vyrobeno v&nbsp;ČR.
+								</p>
+								<div class="product__sizes" role="radiogroup" aria-label="Velikost">
+									<label class="product__size">
+										<input class="product__input" type="radio" name="size" value="S">
+										<span class="product__value">S</span>
+									</label>
+									<label class="product__size">
+										<input class="product__input" type="radio" name="size" value="M">
+										<span class="product__value">M</span>
+									</label>
+									<label class="product__size">
+										<input class="product__input" type="radio" name="size" value="L">
+										<span class="product__value">L</span>
+									</label>
+									<label class="product__size">
+										<input class="product__input" type="radio" name="size" value="XL">
+										<span class="product__value">XL</span>
+									</label>
+									<label class="product__size">
+										<input class="product__input" type="radio" name="size" value="XXL">
+										<span class="product__value">XXL</span>
+									</label>
+								</div>
+								<div class="product__order">
+									<p class="product__price">
+										650&nbsp;Kč
+										<span class="product__note">vč. DPH · doprava ČR/SK</span>
+									</p>
+									<a href="#" data-fls-cursor-label="Objednat" data-fls-button="" class="product__buy button button--solid">
+										<span class="button__text">Objednat</span>
+									</a>
+								</div>
+							</div>
+							<div data-fls-watcher="fade" data-fls-watcher-once="" data-fls-spollers="768,max" class="tour">
+								<details class="tour__spoller" open>
+									<summary class="tour__title">Termíny tour 2026</summary>
+									<div class="tour__body">
+										<ol class="tour__list">
+											<li class="tour__item">
+												<span class="tour__date">24.4.</span>
+												<span class="tour__city">Pardubice</span>
+											</li>
+											<li class="tour__item">
+												<span class="tour__date">26.4.</span>
+												<span class="tour__city">Chrudim</span>
+											</li>
+											<li class="tour__item">
+												<span class="tour__date">28.4.</span>
+												<span class="tour__city">Přelouč</span>
+											</li>
+											<li class="tour__item">
+												<span class="tour__date">30.4.</span>
+												<span class="tour__city">Holice</span>
+											</li>
+											<li class="tour__item">
+												<span class="tour__date">03.5.</span>
+												<span class="tour__city">Hradec Králové</span>
+											</li>
+											<li class="tour__item">
+												<span class="tour__date">05.5.</span>
+												<span class="tour__city">Nový Bydžov</span>
+											</li>
+											<li class="tour__item">
+												<span class="tour__date">07.5.</span>
+												<span class="tour__city">Jaroměř</span>
+											</li>
+											<li class="tour__item">
+												<span class="tour__date">10.5.</span>
+												<span class="tour__city">Náchod</span>
+											</li>
+											<li class="tour__item">
+												<span class="tour__date">13.5.</span>
+												<span class="tour__city">Poděbrady</span>
+											</li>
+											<li class="tour__item">
+												<span class="tour__date">16.5.</span>
+												<span class="tour__city">Kolín</span>
+											</li>
+										</ol>
+									</div>
+								</details>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section data-fls-contact="" data-fls-watcher="navigator" class="contact section" id="kontakt">
+					<div class="contact__container">
+						<div class="contact__info">
+							<p class="section__label">Kontakt</p>
+							<h2 data-fls-splittype="" data-fls-watcher="" data-fls-watcher-once="" class="section__title">
+								<span class="contact__accent">Booking,</span>
+								<br>
+								spolupráce,
+								<br>
+								info.
+							</h2>
+							<p data-fls-watcher="fade" data-fls-watcher-once="" class="contact__text">
+								Zajímá vás koncert, spolupráce nebo se chcete jen ozvat? Napište – odpovídáme rychle.
+							</p>
+							<ul data-fls-watcher="fade" data-fls-watcher-once="" class="contact__socials">
+								<li class="contact__item">
+									<a href="#" data-fls-cursor-label="Otevřít" class="contact__social">Instagram</a>
+								</li>
+								<li class="contact__item">
+									<a href="#" data-fls-cursor-label="Otevřít" class="contact__social">Facebook</a>
+								</li>
+								<li class="contact__item">
+									<a href="#" data-fls-cursor-label="Otevřít" class="contact__social">YouTube</a>
+								</li>
+								<li class="contact__item">
+									<a href="#" data-fls-cursor-label="Otevřít" class="contact__social">Spotify</a>
+								</li>
+							</ul>
+						</div>
+						<div data-fls-watcher="fade" data-fls-watcher-once="" class="contact__cards">
+							<a href="mailto:info@stodolaband.cz" data-fls-cursor-label="Napsat" class="contact-card">
+								<span class="contact-card__body">
+									<span class="contact-card__label">E-mail</span>
+									<span class="contact-card__value">info@stodolaband.cz</span>
+								</span>
+								<span class="contact-card__icon">
+									<svg class="contact-card__image" aria-hidden="true">
+										<use xlink:href="./assets/img/spritemap.svg#sprite-mail"></use>
+									</svg>
+								</span>
+							</a>
+							<a href="mailto:booking@stodolaband.cz" data-fls-cursor-label="Napsat" class="contact-card">
+								<span class="contact-card__body">
+									<span class="contact-card__label">Booking</span>
+									<span class="contact-card__value">booking@stodolaband.cz</span>
+								</span>
+								<span class="contact-card__icon">
+									<svg class="contact-card__image" aria-hidden="true">
+										<use xlink:href="./assets/img/spritemap.svg#sprite-arrow-right"></use>
+									</svg>
+								</span>
+							</a>
+							<div class="contact-card">
+								<span class="contact-card__body">
+									<span class="contact-card__label">Sídlo</span>
+									<span class="contact-card__value">Pardubice, CZ</span>
+								</span>
+								<span class="contact-card__icon">
+									<svg class="contact-card__image" aria-hidden="true">
+										<use xlink:href="./assets/img/spritemap.svg#sprite-pin"></use>
+									</svg>
+								</span>
+							</div>
+						</div>
+					</div>
+				</section>
+			</main>
+			<footer data-fls-footer="" class="footer">
+				<div class="footer__container">
+					<div class="footer__brand">
+						<img class="footer__logo" alt="" width="400" height="400" loading="lazy" src="./assets/img/logo.webp">
+						<span class="footer__copy">
+							©
+							<span data-fls-footer-year="">2026</span>
+							STODOLA
+						</span>
+					</div>
+					<p class="footer__text">Pop-rock · Pardubice</p>
+					<p class="footer__text">Všechna práva vyhrazena</p>
+				</div>
+			</footer>
+		</div>
+	</body>
 </html>
